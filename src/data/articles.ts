@@ -97,7 +97,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['image dimensions vs ratio', 'resolution vs aspect ratio', 'pixel ratio vs display ratio'],
     wordCountTarget: 1700,
     readTimeMinutes: 7,
-    internalLinks: ['/guides/what-is-aspect-ratio', '/guides/common-screen-resolutions', '/16-9-aspect-ratio-calculator'],
+    internalLinks: ['/guides/what-is-aspect-ratio', '/guides/common-screen-resolutions', '/guides/resize-image-without-losing-quality', '/16-9-aspect-ratio-calculator'],
     faqs: [
       { question: 'Can two images have different pixel dimensions but the same aspect ratio?', answer: 'Yes. E.g., 1920x1080 and 3840x2160 both have a 16:9 aspect ratio.' }
     ]
@@ -116,7 +116,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['display resolution chart', '1080p pixels', '4k resolution dimensions'],
     wordCountTarget: 2200,
     readTimeMinutes: 10,
-    internalLinks: ['/compare/1080p-vs-1440p', '/compare/1440p-vs-4k', '/16-9-aspect-ratio-calculator'],
+    internalLinks: ['/compare/1080p-vs-1440p', '/compare/1440p-vs-4k', '/16-9-aspect-ratio-calculator', '/guides/what-is-2k-resolution', '/guides/4k-vs-uhd-difference'],
     faqs: [
       { question: 'What aspect ratio do 1080p, 1440p, and 4K share?', answer: 'All three share the standard 16:9 widescreen aspect ratio.' }
     ]
@@ -133,7 +133,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['fhd vs qhd vs uhd', 'best resolution for gaming', '1440p vs 4k gaming'],
     wordCountTarget: 2500,
     readTimeMinutes: 11,
-    internalLinks: ['/compare/1080p-vs-1440p', '/compare/1440p-vs-4k'],
+    internalLinks: ['/compare/1080p-vs-1440p', '/compare/1440p-vs-4k', '/guides/what-is-2k-resolution', '/guides/4k-vs-uhd-difference'],
     faqs: [
       { question: 'Is 1440p worth it over 1080p for gaming?', answer: 'Yes, 1440p offers a 77% increase in pixel count over 1080p without requiring extreme 4K GPU power.' }
     ]
@@ -167,7 +167,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['pixels per inch calculator', 'dots per inch print', 'retina display ppi'],
     wordCountTarget: 1800,
     readTimeMinutes: 8,
-    internalLinks: ['/guides/pixel-dimensions-vs-aspect-ratio', '/guides/aspect-ratio-for-printing-photos'],
+    internalLinks: ['/guides/pixel-dimensions-vs-aspect-ratio', '/guides/aspect-ratio-for-printing-photos', '/guides/viewing-distance-print-resolution'],
     faqs: [
       { question: 'What is the difference between PPI and DPI?', answer: 'PPI refers to digital screen pixel density, while DPI refers to physical printer ink dot density.' }
     ]
@@ -221,7 +221,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['instagram post dimensions', 'instagram reels aspect ratio', '4 5 aspect ratio instagram'],
     wordCountTarget: 2400,
     readTimeMinutes: 10,
-    internalLinks: ['/4-5-aspect-ratio-calculator', '/1-1-aspect-ratio-calculator', '/9-16-aspect-ratio-calculator', '/compare/instagram-post-vs-reel'],
+    internalLinks: ['/4-5-aspect-ratio-calculator', '/1-1-aspect-ratio-calculator', '/9-16-aspect-ratio-calculator', '/guides/pinterest-pin-dimensions-aspect-ratio'],
     faqs: [
       { question: 'What is the highest resolution for an Instagram portrait post?', answer: '1080x1350 pixels (4:5 aspect ratio).' }
     ]
@@ -255,7 +255,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['facebook cover photo dimensions', 'facebook feed ad size', '1.91:1 aspect ratio facebook'],
     wordCountTarget: 2100,
     readTimeMinutes: 9,
-    internalLinks: ['/1-1-aspect-ratio-calculator', '/16-9-aspect-ratio-calculator'],
+    internalLinks: ['/1-1-aspect-ratio-calculator', '/16-9-aspect-ratio-calculator', '/guides/twitter-x-image-sizes-aspect-ratio'],
     faqs: [
       { question: 'What aspect ratio is recommended for Facebook Feed Ads?', answer: '1:1 (Square - 1080x1080) and 4:5 (Mobile Portrait - 1080x1350) generate highest CTR.' }
     ]
@@ -272,7 +272,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['linkedin post dimensions', 'linkedin carousel ratio', 'linkedin banner dimensions'],
     wordCountTarget: 1900,
     readTimeMinutes: 8,
-    internalLinks: ['/1-1-aspect-ratio-calculator', '/guides/best-aspect-ratio-for-facebook-ads'],
+    internalLinks: ['/1-1-aspect-ratio-calculator', '/guides/best-aspect-ratio-for-facebook-ads', '/guides/twitter-x-image-sizes-aspect-ratio'],
     faqs: [
       { question: 'What aspect ratio works best for LinkedIn desktop and mobile feeds?', answer: 'Square (1:1 - 1080x1080) and Portrait (4:5 - 1080x1350) occupy maximum mobile feed screen area.' }
     ]
@@ -690,7 +690,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['14x48 billboard dimensions', 'large format printing scale ratio', '1:10 vector scale illustrator'],
     wordCountTarget: 2000,
     readTimeMinutes: 9,
-    internalLinks: ['/guides/ppi-and-dpi-explained', '/guides/how-to-calculate-aspect-ratio'],
+    internalLinks: ['/guides/ppi-and-dpi-explained', '/guides/how-to-calculate-aspect-ratio', '/guides/viewing-distance-print-resolution'],
     faqs: [
       { question: 'What is the standard aspect ratio of a traditional 14x48 foot highway billboard?', answer: '24:7 ratio (~3.43:1 widescreen strip).' }
     ]
@@ -743,7 +743,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['proportional image resizing', 'bicubic resampling aspect ratio', 'prevent image distortion'],
     wordCountTarget: 1800,
     readTimeMinutes: 8,
-    internalLinks: ['/guides/how-to-calculate-aspect-ratio', '/guides/pixel-dimensions-vs-aspect-ratio'],
+    internalLinks: ['/guides/how-to-calculate-aspect-ratio', '/guides/pixel-dimensions-vs-aspect-ratio', '/guides/resize-image-without-losing-quality'],
     faqs: [
       { question: 'Why do images stretch when resized?', answer: 'Stretching occurs when width and height are forced into a new aspect ratio without proportional scaling or cropping.' }
     ]
@@ -898,7 +898,7 @@ export const ARTICLES_DATA: ArticleMetadata[] = [
     secondaryKeywords: ['social media size cheat sheet 2026', 'social media aspect ratio guide', 'instagram youtube tiktok image sizes'],
     wordCountTarget: 3000,
     readTimeMinutes: 12,
-    internalLinks: ['/guides/best-aspect-ratio-for-instagram', '/guides/best-aspect-ratio-for-youtube', '/guides/best-aspect-ratio-for-tiktok', '/4-5-aspect-ratio-calculator', '/1-1-aspect-ratio-calculator', '/9-16-aspect-ratio-calculator'],
+    internalLinks: ['/guides/best-aspect-ratio-for-instagram', '/guides/best-aspect-ratio-for-youtube', '/guides/best-aspect-ratio-for-tiktok', '/guides/pinterest-pin-dimensions-aspect-ratio', '/guides/twitter-x-image-sizes-aspect-ratio', '/4-5-aspect-ratio-calculator', '/1-1-aspect-ratio-calculator', '/9-16-aspect-ratio-calculator'],
     faqs: [
       { question: 'What is the most universal aspect ratio across social media platforms?', answer: '1:1 Square (1080x1080) for cross-platform static feeds and 9:16 Vertical (1080x1920) for short-form mobile video.' },
       { question: 'Why do social platforms compress uploaded images?', answer: 'To speed up mobile feed load times and reduce server bandwidth. Uploading exact recommended pixel dimensions prevents aggressive recompression.' }
