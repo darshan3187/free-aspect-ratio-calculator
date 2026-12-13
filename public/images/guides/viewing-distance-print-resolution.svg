@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Viewing Distance vs. Required Print DPI">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#27140b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1050" cy="110" r="240" fill="#c2410c" opacity="0.14"/>
+  <circle cx="150" cy="540" r="200" fill="#f97316" opacity="0.10"/>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="36" width="1104" height="2" fill="#f97316" opacity="0.35"/>
+  <rect x="48" y="54" rx="14" ry="14" width="246" height="30" fill="#f97316" fill-opacity="0.18" stroke="#f97316" stroke-opacity="0.5"/>
+  <text x="66" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#fb923c" letter-spacing="1.2">HUMAN EYE ACUITY MATH</text>
+  <text x="1152" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717a">freeaspectratiocalculator.online</text>
+
+  <!-- Title -->
+  <text x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="800" fill="#ffffff">Viewing Distance vs. Required Print DPI</text>
+  <text x="48" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#a1a1aa">Why 8×10 prints need 300 DPI at 12 inches while billboards look sharp at 20 DPI</text>
+
+  <!-- Diagram Canvas -->
+  
+    <rect x="60" y="205" width="560" height="340" rx="16" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+    <rect x="115" y="245" width="450" height="220" rx="8" fill="#f97316" fill-opacity="0.15" stroke="#fb923c" stroke-width="2.5"/>
+    <!-- Width Arrow -->
+    <line x1="115" y1="228" x2="565" y2="228" stroke="#fb923c" stroke-width="2"/>
+    <text x="340" y="222" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#fb923c">Viewing Distance (D)</text>
+    <!-- Height Arrow -->
+    <line x1="95" y1="245" x2="95" y2="465" stroke="#fb923c" stroke-width="2"/>
+    <text x="88" y="360" text-anchor="end" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#fb923c">DPI</text>
+    <text x="340" y="348" text-anchor="middle" font-family="ui-monospace, monospace" font-size="28" font-weight="800" fill="#ffffff">3438 ÷ D</text>
+    <text x="340" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="15" fill="#d4d4d8">Minimum Sharp Print DPI</text>
+    <text x="340" y="512" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#a1a1aa">12 in → ~286 DPI  |  36 in → ~95 DPI  |  15 ft (180 in) → ~19 DPI</text>
+
+    <!-- Formula Steps -->
+    
+        <rect x="650" y="205" width="490" height="102" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+        <text x="676" y="241" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#fb923c">HANDHELD PHOTO (12 INCHES)</text>
+        <text x="676" y="275" font-family="ui-monospace, monospace" font-size="19" font-weight="700" fill="#ffffff">3438 ÷ 12&quot; = 287 DPI (Use 300 DPI)</text>
+      
+        <rect x="650" y="321" width="490" height="102" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+        <text x="676" y="357" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#fb923c">WALL POSTER (3 FEET / 36 IN)</text>
+        <text x="676" y="391" font-family="ui-monospace, monospace" font-size="19" font-weight="700" fill="#ffffff">3438 ÷ 36&quot; = 95 DPI (Use 100–150 DPI)</text>
+      
+        <rect x="650" y="437" width="490" height="102" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+        <text x="676" y="473" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#fb923c">BILLBOARD (20 FEET / 240 IN)</text>
+        <text x="676" y="507" font-family="ui-monospace, monospace" font-size="19" font-weight="700" fill="#ffffff">3438 ÷ 240&quot; = 14.3 DPI (Use 15–30 DPI)</text>
+      
+  
+
+  <!-- Bottom Footer Rule -->
+  <rect x="48" y="582" width="1104" height="1" fill="#27272a"/>
+  <text x="48" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a">TECHNICAL REFERENCE DIAGRAM</text>
+  <text x="1152" y="606" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#fb923c">PRECISION ASPECT RATIO GUIDE</text>
+</svg>

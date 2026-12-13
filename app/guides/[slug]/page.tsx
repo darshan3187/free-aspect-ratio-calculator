@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { ARTICLES_DATA } from '@/data/articles';
 import { DETAILED_GUIDES } from '@/data/guideContent';
+import { GUIDE_IMAGES } from '@/data/guideImages';
 import CalculatorHeader from '@/components/CalculatorHeader';
 import FooterSection from '@/components/FooterSection';
 import { generateArticleSchema, generateFAQSchema, generateBreadcrumbSchema } from '@/utils/schema';
@@ -78,6 +79,7 @@ export default async function ArticlePage({ params }: PageProps) {
   }
 
   const customContent = DETAILED_GUIDES[slug];
+  const guideImage = GUIDE_IMAGES[slug];
 
   const categorySiblings = ARTICLES_DATA
     .filter((a) => a.category === article.category && a.slug !== article.slug)
@@ -151,6 +153,24 @@ export default async function ArticlePage({ params }: PageProps) {
 
       {/* Main Content Area */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 space-y-10">
+        {/* Topic-Specific Technical Diagram */}
+        {guideImage && (
+          <figure className="rounded-2xl overflow-hidden border border-neutral-800 bg-neutral-900/60 shadow-lg">
+            <img
+              src={guideImage.src}
+              alt={guideImage.alt}
+              width={1200}
+              height={630}
+              loading="eager"
+              decoding="async"
+              className="w-full h-auto block"
+            />
+            <figcaption className="px-5 py-3 text-xs text-neutral-400 border-t border-neutral-800/80 bg-neutral-950/60">
+              {guideImage.caption}
+            </figcaption>
+          </figure>
+        )}
+
         {/* Key Takeaways Card */}
         <div className="bg-neutral-900/70 border border-neutral-800 rounded-2xl p-6 space-y-3">
           <h2 className="text-sm font-mono text-blue-400 uppercase tracking-wider">

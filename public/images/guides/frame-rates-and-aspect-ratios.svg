@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Frame Rates (FPS) Paired With Aspect Ratios">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1050" cy="110" r="240" fill="#6d28d9" opacity="0.14"/>
+  <circle cx="150" cy="540" r="200" fill="#8b5cf6" opacity="0.10"/>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="36" width="1104" height="2" fill="#8b5cf6" opacity="0.35"/>
+  <rect x="48" y="54" rx="14" ry="14" width="196" height="30" fill="#8b5cf6" fill-opacity="0.18" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  <text x="66" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#a78bfa" letter-spacing="1.2">MOTION &amp; CADENCE</text>
+  <text x="1152" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717a">freeaspectratiocalculator.online</text>
+
+  <!-- Title -->
+  <text x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="800" fill="#ffffff">Frame Rates (FPS) Paired With Aspect Ratios</text>
+  <text x="48" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#a1a1aa">Matching 24fps cinema cadence, 30fps broadcast, and 60fps sports/gaming pipelines</text>
+
+  <!-- Diagram Canvas -->
+  
+      <rect x="60" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="72" y="308.6122733612273" width="317.3333333333333" height="132.77545327754532" rx="6" fill="#a78bfa" fill-opacity="0.22" stroke="#a78bfa" stroke-width="2.5"/>
+      <line x1="72" y1="308.6122733612273" x2="389.3333333333333" y2="441.3877266387726" stroke="#a78bfa" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="230.66666666666666" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">24 fps</text>
+      <text x="230.66666666666666" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">Theatrical Cinema</text>
+      <text x="230.66666666666666" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#a78bfa">2.39:1 / 1.85:1 • 180° Shutter</text>
+    
+      <rect x="429.33333333333337" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="546.5625" y="280" width="106.875" height="190" rx="6" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-width="2.5"/>
+      <line x1="546.5625" y1="280" x2="653.4375" y2="470" stroke="#8b5cf6" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="600" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">30 / 60</text>
+      <text x="600" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">Social Reels &amp; Shorts</text>
+      <text x="600" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#a78bfa">9:16 • Crisp Motion</text>
+    
+      <rect x="798.6666666666666" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="810.6666666666666" y="285.75" width="317.3333333333333" height="178.5" rx="6" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-width="2.5"/>
+      <line x1="810.6666666666666" y1="285.75" x2="1128" y2="464.25" stroke="#8b5cf6" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="969.3333333333333" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">60 / 120</text>
+      <text x="969.3333333333333" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">Broadcast &amp; Esports</text>
+      <text x="969.3333333333333" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#a78bfa">16:9 • High Frame Rate</text>
+    
+
+  <!-- Bottom Footer Rule -->
+  <rect x="48" y="582" width="1104" height="1" fill="#27272a"/>
+  <text x="48" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a">TECHNICAL REFERENCE DIAGRAM</text>
+  <text x="1152" y="606" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a78bfa">PRECISION ASPECT RATIO GUIDE</text>
+</svg>

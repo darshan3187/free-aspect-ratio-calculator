@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Cinematic Aspect Ratios: 1.85:1, 2.39:1 &amp; IMAX">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1050" cy="110" r="240" fill="#6d28d9" opacity="0.14"/>
+  <circle cx="150" cy="540" r="200" fill="#8b5cf6" opacity="0.10"/>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="36" width="1104" height="2" fill="#8b5cf6" opacity="0.35"/>
+  <rect x="48" y="54" rx="14" ry="14" width="306" height="30" fill="#8b5cf6" fill-opacity="0.18" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  <text x="66" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#a78bfa" letter-spacing="1.2">THEATRICAL CINEMA STANDARDS</text>
+  <text x="1152" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717a">freeaspectratiocalculator.online</text>
+
+  <!-- Title -->
+  <text x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="800" fill="#ffffff">Cinematic Aspect Ratios: 1.85:1, 2.39:1 &amp; IMAX</text>
+  <text x="48" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#a1a1aa">Overlaid theatrical projection gates showing horizontal scope vs vertical IMAX height</text>
+
+  <!-- Diagram Canvas -->
+  
+      <rect x="100" y="158.2167832167832" width="620" height="433.5664335664336" rx="4" fill="#8b5cf6" fill-opacity="0.09" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="8 6"/>
+      <text x="114" y="180.2167832167832" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#38bdf8">1.43:1 IMAX 70mm</text>
+    
+      <rect x="100" y="207.43243243243245" width="620" height="335.1351351351351" rx="4" fill="none" fill-opacity="0.09" stroke="#a78bfa" stroke-width="2.5" />
+      <text x="114" y="229.43243243243245" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#a78bfa">1.85:1 DCI Flat</text>
+    
+      <rect x="100" y="245.29288702928872" width="620" height="259.41422594142256" rx="4" fill="none" fill-opacity="0.09" stroke="#f472b6" stroke-width="2.5" />
+      <text x="114" y="267.29288702928875" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#f472b6">2.39:1 Anamorphic Scope</text>
+    
+      <rect x="770" y="210" width="370" height="94" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      <circle cx="798" cy="242" r="7" fill="#38bdf8"/>
+      <text x="818" y="247" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">1.43:1 IMAX 70mm</text>
+      <text x="792" y="278" font-family="ui-monospace, monospace" font-size="13" fill="#a1a1aa">Tallest theatrical canvas (1.43:1) for immersive vertical scale</text>
+    
+      <rect x="770" y="322" width="370" height="94" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      <circle cx="798" cy="354" r="7" fill="#a78bfa"/>
+      <text x="818" y="359" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">1.85:1 DCI Flat</text>
+      <text x="792" y="390" font-family="ui-monospace, monospace" font-size="13" fill="#a1a1aa">Standard US theatrical widescreen (1998×1080 / 3996×2160)</text>
+    
+      <rect x="770" y="434" width="370" height="94" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      <circle cx="798" cy="466" r="7" fill="#f472b6"/>
+      <text x="818" y="471" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">2.39:1 Anamorphic Scope</text>
+      <text x="792" y="502" font-family="ui-monospace, monospace" font-size="13" fill="#a1a1aa">Ultra-widescreen cinema (2048×858 / 4096×1716)</text>
+    
+
+  <!-- Bottom Footer Rule -->
+  <rect x="48" y="582" width="1104" height="1" fill="#27272a"/>
+  <text x="48" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a">TECHNICAL REFERENCE DIAGRAM</text>
+  <text x="1152" y="606" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a78bfa">PRECISION ASPECT RATIO GUIDE</text>
+</svg>

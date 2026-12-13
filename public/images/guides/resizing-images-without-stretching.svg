@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Resizing Images Without Stretching or Squishing">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#042f2e"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1050" cy="110" r="240" fill="#0f766e" opacity="0.14"/>
+  <circle cx="150" cy="540" r="200" fill="#14b8a6" opacity="0.10"/>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="36" width="1104" height="2" fill="#14b8a6" opacity="0.35"/>
+  <rect x="48" y="54" rx="14" ry="14" width="236" height="30" fill="#14b8a6" fill-opacity="0.18" stroke="#14b8a6" stroke-opacity="0.5"/>
+  <text x="66" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#2dd4bf" letter-spacing="1.2">ZERO DISTORTION MATH</text>
+  <text x="1152" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717a">freeaspectratiocalculator.online</text>
+
+  <!-- Title -->
+  <text x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="800" fill="#ffffff">Resizing Images Without Stretching or Squishing</text>
+  <text x="48" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#a1a1aa">Proportional dimension locking and CSS object-fit: cover / contain strategies</text>
+
+  <!-- Diagram Canvas -->
+  
+    <!-- Left Panel: Before / Baseline -->
+    <rect x="60" y="205" width="520" height="340" rx="16" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+    <text x="90" y="242" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#f87171">UNCONSTRAINED RESIZE (DISTORTED)</text>
+    <rect x="90" y="265" width="460" height="190" rx="10" fill="#09090b" stroke="#3f3f46" stroke-dasharray="6 4"/>
+    <text x="320" y="352" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#fca5a5">16:9 Forced → 1:1</text>
+    <text x="320" y="384" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#a1a1aa">Squishes circles into ovals &amp; warps faces</text>
+    <text x="90" y="505" font-family="system-ui, sans-serif" font-size="15" fill="#d4d4d8">Never set both width &amp; height without aspect lock</text>
+
+    <!-- Right Panel: Optimized / Target -->
+    <rect x="620" y="205" width="520" height="340" rx="16" fill="#18181b" stroke="#14b8a6" stroke-width="2"/>
+    <text x="650" y="242" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#2dd4bf">PROPORTIONAL / OBJECT-FIT: COVER</text>
+    <rect x="650" y="265" width="460" height="190" rx="10" fill="#14b8a6" fill-opacity="0.14" stroke="#2dd4bf" stroke-width="2"/>
+    <text x="880" y="352" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">1080×1080 (Locked)</text>
+    <text x="880" y="384" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#2dd4bf">Scales uniformly then crops clean overflow</text>
+    <text x="650" y="505" font-family="system-ui, sans-serif" font-size="15" fill="#e4e4e7">Zero geometric distortion on any container</text>
+  
+
+  <!-- Bottom Footer Rule -->
+  <rect x="48" y="582" width="1104" height="1" fill="#27272a"/>
+  <text x="48" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a">TECHNICAL REFERENCE DIAGRAM</text>
+  <text x="1152" y="606" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#2dd4bf">PRECISION ASPECT RATIO GUIDE</text>
+</svg>

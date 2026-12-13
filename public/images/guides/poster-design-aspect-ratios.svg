@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Standard Poster Design Sizes &amp; Ratios">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1050" cy="110" r="240" fill="#047857" opacity="0.14"/>
+  <circle cx="150" cy="540" r="200" fill="#10b981" opacity="0.10"/>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="36" width="1104" height="2" fill="#10b981" opacity="0.35"/>
+  <rect x="48" y="54" rx="14" ry="14" width="226" height="30" fill="#10b981" fill-opacity="0.18" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="66" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#34d399" letter-spacing="1.2">PRINT POSTER SIZING</text>
+  <text x="1152" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717a">freeaspectratiocalculator.online</text>
+
+  <!-- Title -->
+  <text x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="800" fill="#ffffff">Standard Poster Design Sizes &amp; Ratios</text>
+  <text x="48" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#a1a1aa">Comparing 18×24 (3:4), 24×36 (2:3), and 27×40 theatrical one-sheet dimensions</text>
+
+  <!-- Diagram Canvas -->
+  
+      <rect x="60" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="159.41666666666666" y="280" width="142.5" height="190" rx="6" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-width="2.5"/>
+      <line x1="159.41666666666666" y1="280" x2="301.91666666666663" y2="470" stroke="#10b981" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="230.66666666666666" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">3:4</text>
+      <text x="230.66666666666666" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">18×24&quot; Art Poster</text>
+      <text x="230.66666666666666" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#34d399">5400×7200 px @ 300 DPI</text>
+    
+      <rect x="429.33333333333337" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="536.6666666666666" y="280" width="126.66666666666666" height="190" rx="6" fill="#34d399" fill-opacity="0.22" stroke="#34d399" stroke-width="2.5"/>
+      <line x1="536.6666666666666" y1="280" x2="663.3333333333333" y2="470" stroke="#34d399" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="600" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">2:3</text>
+      <text x="600" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">24×36&quot; Standard Print</text>
+      <text x="600" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#34d399">7200×10800 px @ 300 DPI</text>
+    
+      <rect x="798.6666666666666" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="905.2083333333333" y="280" width="128.25" height="190" rx="6" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-width="2.5"/>
+      <line x1="905.2083333333333" y1="280" x2="1033.4583333333333" y2="470" stroke="#10b981" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="969.3333333333333" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">27:40</text>
+      <text x="969.3333333333333" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">27×40&quot; Movie One-Sheet</text>
+      <text x="969.3333333333333" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#34d399">0.675:1 Theatrical</text>
+    
+
+  <!-- Bottom Footer Rule -->
+  <rect x="48" y="582" width="1104" height="1" fill="#27272a"/>
+  <text x="48" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a">TECHNICAL REFERENCE DIAGRAM</text>
+  <text x="1152" y="606" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#34d399">PRECISION ASPECT RATIO GUIDE</text>
+</svg>

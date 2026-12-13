@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="ISO A-Series (1:√2) vs. US Letter Paper Ratios">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#27140b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1050" cy="110" r="240" fill="#c2410c" opacity="0.14"/>
+  <circle cx="150" cy="540" r="200" fill="#f97316" opacity="0.10"/>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="36" width="1104" height="2" fill="#f97316" opacity="0.35"/>
+  <rect x="48" y="54" rx="14" ry="14" width="236" height="30" fill="#f97316" fill-opacity="0.18" stroke="#f97316" stroke-opacity="0.5"/>
+  <text x="66" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#fb923c" letter-spacing="1.2">ISO 216 • 1:√2 RATIO</text>
+  <text x="1152" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717a">freeaspectratiocalculator.online</text>
+
+  <!-- Title -->
+  <text x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="800" fill="#ffffff">ISO A-Series (1:√2) vs. US Letter Paper Ratios</text>
+  <text x="48" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#a1a1aa">Why A3 halves cleanly into A4 and A5 with identical proportions, unlike US Letter</text>
+
+  <!-- Diagram Canvas -->
+  
+      <rect x="60" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="163.4813767090995" y="280" width="134.37057991513436" height="190" rx="6" fill="#fb923c" fill-opacity="0.22" stroke="#fb923c" stroke-width="2.5"/>
+      <line x1="163.4813767090995" y1="280" x2="297.8519566242338" y2="470" stroke="#fb923c" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="230.66666666666666" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">1:1.414</text>
+      <text x="230.66666666666666" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">A4 (210 × 297 mm)</text>
+      <text x="230.66666666666666" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#fb923c">Halves cleanly to A5</text>
+    
+      <rect x="429.33333333333337" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="532.8147100424328" y="280" width="134.37057991513436" height="190" rx="6" fill="#f97316" fill-opacity="0.12" stroke="#f97316" stroke-width="2.5"/>
+      <line x1="532.8147100424328" y1="280" x2="667.1852899575672" y2="470" stroke="#f97316" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="600" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">1:1.414</text>
+      <text x="600" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">A3 (297 × 420 mm)</text>
+      <text x="600" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#fb923c">2× A4 • Same 1:√2 Ratio</text>
+    
+      <rect x="798.6666666666666" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="895.9242424242424" y="280" width="146.8181818181818" height="190" rx="6" fill="#f97316" fill-opacity="0.12" stroke="#f97316" stroke-width="2.5"/>
+      <line x1="895.9242424242424" y1="280" x2="1042.7424242424242" y2="470" stroke="#f97316" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="969.3333333333333" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">1:1.294</text>
+      <text x="969.3333333333333" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">US Letter (8.5 × 11&quot;)</text>
+      <text x="969.3333333333333" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#fb923c">Halving changes ratio to 1.545</text>
+    
+
+  <!-- Bottom Footer Rule -->
+  <rect x="48" y="582" width="1104" height="1" fill="#27272a"/>
+  <text x="48" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a">TECHNICAL REFERENCE DIAGRAM</text>
+  <text x="1152" y="606" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#fb923c">PRECISION ASPECT RATIO GUIDE</text>
+</svg>

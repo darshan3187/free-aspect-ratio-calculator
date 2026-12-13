@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Letterboxing, Pillarboxing &amp; Windowboxing">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1050" cy="110" r="240" fill="#6d28d9" opacity="0.14"/>
+  <circle cx="150" cy="540" r="200" fill="#8b5cf6" opacity="0.10"/>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="36" width="1104" height="2" fill="#8b5cf6" opacity="0.35"/>
+  <rect x="48" y="54" rx="14" ry="14" width="266" height="30" fill="#8b5cf6" fill-opacity="0.18" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  <text x="66" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#a78bfa" letter-spacing="1.2">FRAMING &amp; MATTE PADDING</text>
+  <text x="1152" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717a">freeaspectratiocalculator.online</text>
+
+  <!-- Title -->
+  <text x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="800" fill="#ffffff">Letterboxing, Pillarboxing &amp; Windowboxing</text>
+  <text x="48" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#a1a1aa">How mismatched source and display aspect ratios create black mattes</text>
+
+  <!-- Diagram Canvas -->
+  
+      <rect x="60" y="205" width="340" height="340" rx="16" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      
+        <rect x="85" y="235" width="290" height="180" rx="6" fill="#000000" stroke="#3f3f46" stroke-width="2"/>
+        <rect x="85" y="268" width="290" height="114" fill="#8b5cf6" fill-opacity="0.28" stroke="#a78bfa" stroke-width="2"/>
+        <text x="230" y="256" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#a1a1aa">TOP BLACK BAR</text>
+        <text x="230" y="404" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#a1a1aa">BOTTOM BLACK BAR</text>
+      
+      <text x="230" y="332" text-anchor="middle" font-family="ui-monospace, monospace" font-size="17" font-weight="800" fill="#ffffff">2.39:1 in 16:9</text>
+      <text x="230" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Letterboxing</text>
+      <text x="230" y="498" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#a78bfa">Wide content on taller display</text>
+    
+      <rect x="430" y="205" width="340" height="340" rx="16" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      
+        <rect x="455" y="235" width="290" height="180" rx="6" fill="#000000" stroke="#3f3f46" stroke-width="2"/>
+        <rect x="500" y="235" width="200" height="180" fill="#8b5cf6" fill-opacity="0.28" stroke="#a78bfa" stroke-width="2"/>
+        <text x="478" y="330" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a1a1aa">BAR</text>
+        <text x="722" y="330" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a1a1aa">BAR</text>
+      
+      <text x="600" y="332" text-anchor="middle" font-family="ui-monospace, monospace" font-size="17" font-weight="800" fill="#ffffff">4:3 in 16:9</text>
+      <text x="600" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Pillarboxing</text>
+      <text x="600" y="498" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#a78bfa">Narrow content on widescreen</text>
+    
+      <rect x="800" y="205" width="340" height="340" rx="16" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      
+        <rect x="825" y="235" width="290" height="180" rx="6" fill="#000000" stroke="#3f3f46" stroke-width="2"/>
+        <rect x="865" y="265" width="210" height="120" fill="#ef4444" fill-opacity="0.22" stroke="#f87171" stroke-width="2"/>
+        <text x="970" y="253" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#fca5a5">4-SIDED PADDING</text>
+      
+      <text x="970" y="332" text-anchor="middle" font-family="ui-monospace, monospace" font-size="17" font-weight="800" fill="#ffffff">Double Matted</text>
+      <text x="970" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Windowboxing</text>
+      <text x="970" y="498" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#a78bfa">4-sided bars from double scaling</text>
+    
+
+  <!-- Bottom Footer Rule -->
+  <rect x="48" y="582" width="1104" height="1" fill="#27272a"/>
+  <text x="48" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a">TECHNICAL REFERENCE DIAGRAM</text>
+  <text x="1152" y="606" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a78bfa">PRECISION ASPECT RATIO GUIDE</text>
+</svg>

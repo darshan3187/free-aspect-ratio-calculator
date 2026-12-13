@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Dual-Monitor Alignment: Horizontal vs. Vertical">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#0c1e35"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1050" cy="110" r="240" fill="#0369a1" opacity="0.14"/>
+  <circle cx="150" cy="540" r="200" fill="#0ea5e9" opacity="0.10"/>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="36" width="1104" height="2" fill="#0ea5e9" opacity="0.35"/>
+  <rect x="48" y="54" rx="14" ry="14" width="276" height="30" fill="#0ea5e9" fill-opacity="0.18" stroke="#0ea5e9" stroke-opacity="0.5"/>
+  <text x="66" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#38bdf8" letter-spacing="1.2">MULTI-DISPLAY ERGONOMICS</text>
+  <text x="1152" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717a">freeaspectratiocalculator.online</text>
+
+  <!-- Title -->
+  <text x="48" y="128" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="32" font-weight="800" fill="#ffffff">Dual-Monitor Alignment: Horizontal vs. Vertical</text>
+  <text x="48" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#a1a1aa">Matching physical height and PPI across 16:9, 21:9, and 9:16 portrait setups</text>
+
+  <!-- Diagram Canvas -->
+  
+      <rect x="60" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="72" y="285.75" width="317.3333333333333" height="178.5" rx="6" fill="#38bdf8" fill-opacity="0.22" stroke="#38bdf8" stroke-width="2.5"/>
+      <line x1="72" y1="285.75" x2="389.3333333333333" y2="464.25" stroke="#38bdf8" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="230.66666666666666" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">16:9 + 16:9</text>
+      <text x="230.66666666666666" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">Dual 27&quot; QHD</text>
+      <text x="230.66666666666666" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#38bdf8">5120×1440 • 109 PPI Match</text>
+    
+      <rect x="429.33333333333337" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="441.33333333333337" y="307" width="317.3333333333333" height="135.99999999999997" rx="6" fill="#0ea5e9" fill-opacity="0.12" stroke="#0ea5e9" stroke-width="2.5"/>
+      <line x1="441.33333333333337" y1="307" x2="758.6666666666667" y2="443" stroke="#0ea5e9" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="600" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">21:9 + 9:16</text>
+      <text x="600" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">34&quot; UW + 24&quot; Portrait</text>
+      <text x="600" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#38bdf8">Coding + Terminal Layout</text>
+    
+      <rect x="798.6666666666666" y="205" width="341.3333333333333" height="340" rx="16" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1.5"/>
+      <rect x="817.3333333333333" y="280" width="304" height="190" rx="6" fill="#0ea5e9" fill-opacity="0.12" stroke="#0ea5e9" stroke-width="2.5"/>
+      <line x1="817.3333333333333" y1="280" x2="1121.3333333333333" y2="470" stroke="#0ea5e9" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+      <text x="969.3333333333333" y="382" text-anchor="middle" font-family="ui-monospace, monospace" font-size="22" font-weight="800" fill="#ffffff">16:10 + 16:9</text>
+      <text x="969.3333333333333" y="495" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#e4e4e7">Laptop + External 27&quot;</text>
+      <text x="969.3333333333333" y="522" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#38bdf8">Align scaling at 100–150%</text>
+    
+
+  <!-- Bottom Footer Rule -->
+  <rect x="48" y="582" width="1104" height="1" fill="#27272a"/>
+  <text x="48" y="606" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a">TECHNICAL REFERENCE DIAGRAM</text>
+  <text x="1152" y="606" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#38bdf8">PRECISION ASPECT RATIO GUIDE</text>
+</svg>
