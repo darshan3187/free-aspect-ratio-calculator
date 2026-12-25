@@ -20,6 +20,7 @@ const CATEGORY_DESCRIPTIONS = {
 
 export default function GuidesSearchClient() {
   const [query, setQuery] = useState('');
+  const [selectedCategory, setSelectedCategory] = useState('All');
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
@@ -63,7 +64,7 @@ export default function GuidesSearchClient() {
           aria-label="Search Aspect Ratio Guides"
           className="relative flex items-center"
         >
-          <Search className="w-4 h-4 text-neutral-300 absolute left-3.5 pointer-events-none" />
+          <Search className="w-4 h-4 text-slate-600 absolute left-3.5 pointer-events-none" />
           <input
             type="search"
             name="q"
@@ -71,14 +72,14 @@ export default function GuidesSearchClient() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search 58 technical guides (e.g. 16:9, Instagram, 4K, print)..."
             aria-label="Search technical guides and tutorials"
-            className="w-full bg-[#0a0a0a] border border-white/15 focus:border-blue-500 rounded-xl pl-10 pr-10 py-3 text-sm text-white placeholder:text-neutral-400 focus:outline-none transition-all shadow-md font-sans"
+            className="w-full bg-white border border-slate-200 focus:border-blue-500 rounded-xl pl-10 pr-10 py-3 text-sm text-slate-900 placeholder:text-slate-500 focus:outline-none transition-all shadow-md font-sans"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery('')}
               aria-label="Clear search query"
-              className="absolute right-3 p-1 rounded-md text-neutral-300 hover:text-white hover:bg-neutral-800 transition-colors cursor-pointer"
+              className="absolute right-3 p-1 rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-200 transition-colors cursor-pointer"
             >
               <X className="w-4 h-4" />
             </button>
@@ -86,19 +87,50 @@ export default function GuidesSearchClient() {
         </form>
 
         {query && (
-          <div className="mt-2.5 flex items-center justify-between text-xs font-mono text-neutral-300 px-1">
+          <div className="mt-2.5 flex items-center justify-between text-xs font-mono text-slate-600 px-1">
             <span>
               Showing {filteredArticles ? filteredArticles.length : 0} {filteredArticles && filteredArticles.length === 1 ? 'guide' : 'guides'} for &ldquo;{query}&rdquo;
             </span>
             <button
               onClick={() => setQuery('')}
-              className="text-blue-400 hover:underline cursor-pointer"
+              className="text-blue-600 hover:underline cursor-pointer"
             >
               Reset Search
             </button>
           </div>
         )}
       </div>
+
+      {/* Quick Category Filter Pills */}
+      {!query && (
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          <button
+            type="button"
+            onClick={() => setSelectedCategory('All')}
+            className={`px-3.5 py-1.5 rounded-full text-xs font-medium border transition-all cursor-pointer ${
+              selectedCategory === 'All'
+                ? 'bg-slate-900 text-white border-white font-semibold shadow-sm'
+                : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300 hover:text-slate-900'
+            }`}
+          >
+            All Guides ({ARTICLES_DATA.length})
+          </button>
+          {Object.entries(categoriesMap).map(([catName, items]) => (
+            <button
+              key={catName}
+              type="button"
+              onClick={() => setSelectedCategory(catName)}
+              className={`px-3.5 py-1.5 rounded-full text-xs font-medium border transition-all cursor-pointer ${
+                selectedCategory === catName
+                  ? 'bg-blue-600 text-white border-blue-500 font-semibold shadow-sm'
+                  : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300 hover:text-slate-900'
+              }`}
+            >
+              {catName} ({items.length})
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* When Active Search Query */}
       {filteredArticles !== null ? (
@@ -108,35 +140,35 @@ export default function GuidesSearchClient() {
               {filteredArticles.map((article) => (
                 <article
                   key={article.slug}
-                  className="bg-neutral-900/60 border border-neutral-800 rounded-xl p-5 hover:border-blue-500 transition-all flex flex-col justify-between group"
+                  className="bg-white border border-slate-200 rounded-xl p-5 hover:border-blue-500 transition-all flex flex-col justify-between group"
                 >
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
-                      <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-900">
+                      <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200">
                         {article.category}
                       </span>
-                      <span className="text-[10px] font-mono text-neutral-300">
+                      <span className="text-[10px] font-mono text-slate-600">
                         {article.readTimeMinutes} min read
                       </span>
                     </div>
 
-                    <h3 className="font-bold text-white text-base group-hover:text-blue-400 transition-colors line-clamp-2">
+                    <h3 className="font-bold text-slate-900 text-base group-hover:text-blue-600 transition-colors line-clamp-2">
                       {article.title}
                     </h3>
 
-                    <p className="text-xs text-neutral-300 line-clamp-3 leading-relaxed font-sans">
+                    <p className="text-xs text-slate-600 line-clamp-3 leading-relaxed font-sans">
                       {article.metaDescription}
                     </p>
                   </div>
 
-                  <div className="mt-4 pt-3 border-t border-neutral-800/60 flex items-center justify-between">
-                    <span className="text-[11px] font-mono text-blue-400 truncate max-w-[180px]">
+                  <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
+                    <span className="text-[11px] font-mono text-blue-600 truncate max-w-[180px]">
                       Topic: {article.primaryKeyword}
                     </span>
                     <Link
                       href={`/guides/${article.slug}`}
                       prefetch={false}
-                      className="text-xs font-mono font-semibold text-blue-400 group-hover:translate-x-1 transition-transform flex items-center gap-1"
+                      className="text-xs font-mono font-semibold text-blue-600 group-hover:translate-x-1 transition-transform flex items-center gap-1"
                     >
                       Read Guide →
                     </Link>
@@ -145,10 +177,10 @@ export default function GuidesSearchClient() {
               ))}
             </div>
           ) : (
-            <div className="text-center py-12 px-4 rounded-2xl bg-neutral-900/40 border border-neutral-800 space-y-3">
-              <BookOpen className="w-8 h-8 text-neutral-400 mx-auto" />
-              <h3 className="text-lg font-bold text-white">No Guides Found</h3>
-              <p className="text-xs sm:text-sm text-neutral-300 max-w-md mx-auto">
+            <div className="text-center py-12 px-4 rounded-2xl bg-white border border-slate-200 space-y-3">
+              <BookOpen className="w-8 h-8 text-slate-500 mx-auto" />
+              <h3 className="text-lg font-bold text-slate-900">No Guides Found</h3>
+              <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto">
                 No articles match &ldquo;{query}&rdquo;. Try searching for popular terms like <strong>16:9</strong>, <strong>Instagram</strong>, <strong>TikTok</strong>, <strong>4K</strong>, or <strong>Printing</strong>.
               </p>
               <button
@@ -162,22 +194,24 @@ export default function GuidesSearchClient() {
         </section>
       ) : (
         /* Default: Categorized Directory (Pre-rendered into Static HTML for Search Crawlers) */
-        <div className="space-y-16">
-          {Object.entries(categoriesMap).map(([categoryName, articles], idx) => (
+        <div className="space-y-12">
+          {Object.entries(categoriesMap)
+            .filter(([categoryName]) => selectedCategory === 'All' || selectedCategory === categoryName)
+            .map(([categoryName, articles], idx) => (
             <section key={categoryName} id={categoryName.toLowerCase().replace(/[^a-z0-9]+/g, '-')} className="space-y-5">
-              <div className="border-b border-neutral-800 pb-4">
+              <div className="border-b border-slate-200 pb-4">
                 <div className="flex items-center justify-between mb-1.5">
-                  <h2 className="text-2xl font-extrabold text-white flex items-center gap-3">
-                    <span className="text-xs font-mono px-2.5 py-1 rounded bg-blue-950 text-blue-300 border border-blue-800">
+                  <h2 className="text-2xl font-extrabold text-slate-900 flex items-center gap-3">
+                    <span className="text-xs font-mono px-2.5 py-1 rounded bg-blue-50 text-blue-700 border border-blue-200">
                       SECTION {idx + 1}
                     </span>
                     {categoryName}
                   </h2>
-                  <span className="text-xs font-mono text-neutral-400">
+                  <span className="text-xs font-mono text-slate-500">
                     {articles.length} Technical Guides
                   </span>
                 </div>
-                <p className="text-xs sm:text-sm text-neutral-400 max-w-4xl leading-relaxed">
+                <p className="text-xs sm:text-sm text-slate-500 max-w-4xl leading-relaxed">
                   {CATEGORY_DESCRIPTIONS[categoryName] || 'In-depth reference manuals and mathematical calculations.'}
                 </p>
               </div>
@@ -186,35 +220,35 @@ export default function GuidesSearchClient() {
                 {articles.map((article) => (
                   <article
                     key={article.slug}
-                    className="bg-neutral-900/60 border border-neutral-800 rounded-xl p-5 hover:border-blue-500 transition-all flex flex-col justify-between group"
+                    className="bg-white border border-slate-200 rounded-xl p-5 hover:border-blue-500 transition-all flex flex-col justify-between group"
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between">
-                        <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-800 text-neutral-200">
+                        <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 text-slate-800">
                           {article.searchIntent}
                         </span>
-                        <span className="text-[10px] font-mono text-neutral-400">
+                        <span className="text-[10px] font-mono text-slate-500">
                           {article.readTimeMinutes} min read
                         </span>
                       </div>
 
-                      <h3 className="font-bold text-white text-base group-hover:text-blue-400 transition-colors line-clamp-2">
+                      <h3 className="font-bold text-slate-900 text-base group-hover:text-blue-600 transition-colors line-clamp-2">
                         {article.title}
                       </h3>
 
-                      <p className="text-xs text-neutral-300 line-clamp-3 leading-relaxed font-sans">
+                      <p className="text-xs text-slate-600 line-clamp-3 leading-relaxed font-sans">
                         {article.metaDescription}
                       </p>
                     </div>
 
-                    <div className="mt-4 pt-3 border-t border-neutral-800/60 flex items-center justify-between">
-                      <span className="text-[11px] font-mono text-blue-400 truncate max-w-[180px]">
+                    <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
+                      <span className="text-[11px] font-mono text-blue-600 truncate max-w-[180px]">
                         Topic: {article.primaryKeyword}
                       </span>
                       <Link
                         href={`/guides/${article.slug}`}
                         prefetch={false}
-                        className="text-xs font-mono font-semibold text-blue-400 group-hover:translate-x-1 transition-transform flex items-center gap-1"
+                        className="text-xs font-mono font-semibold text-blue-600 group-hover:translate-x-1 transition-transform flex items-center gap-1"
                       >
                         Read Guide →
                       </Link>

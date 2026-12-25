@@ -137,26 +137,26 @@ export default function VisualCanvas({
   return (
     <div className="studio-card p-4 sm:p-5 mb-6">
       {/* Title Bar & Canvas Controls */}
-      <div className="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-white/[0.08]">
+      <div className="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-200">
         <div className="flex items-center gap-2">
-          <Eye className="w-4 h-4 text-neutral-300 flex-shrink-0" />
-          <h2 className="text-sm font-semibold text-white font-sans">Visual Canvas</h2>
+          <Eye className="w-4 h-4 text-slate-600 flex-shrink-0" />
+          <h2 className="text-sm font-semibold text-slate-900 font-sans">Visual Canvas</h2>
         </div>
 
         <div className="flex items-center gap-1.5">
           <button
             onClick={() => setShowCompareModal(true)}
             aria-label="Compare ratios side by side"
-            className="px-2.5 py-1 rounded-full text-xs font-mono font-medium bg-[#171717] hover:bg-neutral-800 text-neutral-300 border border-white/10 transition-all flex items-center gap-1 cursor-pointer"
+            className="px-2.5 py-1 rounded-full text-xs font-mono font-medium bg-slate-100 hover:bg-slate-200 text-slate-600 border border-slate-200 transition-all flex items-center gap-1 cursor-pointer"
           >
-            <Columns className="w-3 h-3 text-neutral-400" />
+            <Columns className="w-3 h-3 text-slate-500" />
             <span>Compare</span>
           </button>
 
           <button
             onClick={() => setFitMode(fitMode === 'cover' ? 'contain' : 'cover')}
             aria-label="Toggle fit mode"
-            className="px-2.5 py-1 rounded-full text-xs font-mono font-medium bg-[#171717] hover:bg-neutral-800 text-neutral-300 border border-white/10 transition-all cursor-pointer"
+            className="px-2.5 py-1 rounded-full text-xs font-mono font-medium bg-slate-100 hover:bg-slate-200 text-slate-600 border border-slate-200 transition-all cursor-pointer"
           >
             {fitMode === 'cover' ? 'Crop' : 'Fit'}
           </button>
@@ -166,8 +166,8 @@ export default function VisualCanvas({
             aria-label="Toggle composition grid"
             className={`px-2.5 py-1 rounded-full text-xs font-mono font-medium flex items-center gap-1 transition-all cursor-pointer border ${
               showGrid
-                ? 'bg-white text-black border-white font-semibold'
-                : 'bg-[#171717] text-neutral-400 border-white/10'
+                ? 'bg-slate-900 text-white border-white font-semibold'
+                : 'bg-slate-100 text-slate-500 border-slate-200'
             }`}
           >
             <Grid className="w-3 h-3" />
@@ -177,14 +177,14 @@ export default function VisualCanvas({
       </div>
 
       {/* Focus Alignment Controls */}
-      <div className="mb-4 p-2 rounded-xl bg-[#000000] border border-white/[0.08] flex items-center justify-between gap-2">
-        <span className="text-xs text-neutral-400 font-mono pl-1">Focus:</span>
+      <div className="mb-4 p-2 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2">
+        <span className="text-xs text-slate-500 font-mono pl-1">Focus:</span>
 
         <div className="flex items-center gap-1">
           <button
             onClick={() => setFocalY(0)}
             className={`px-2.5 py-1 rounded-full text-xs font-mono font-medium transition-all cursor-pointer border ${
-              focalY <= 15 ? 'bg-white text-black border-white font-semibold' : 'bg-[#171717] text-neutral-400 border-white/10'
+              focalY <= 15 ? 'bg-slate-900 text-white border-white font-semibold' : 'bg-slate-100 text-slate-500 border-slate-200'
             }`}
           >
             Top
@@ -192,7 +192,7 @@ export default function VisualCanvas({
           <button
             onClick={() => setFocalY(50)}
             className={`px-2.5 py-1 rounded-full text-xs font-mono font-medium transition-all cursor-pointer border ${
-              focalY > 15 && focalY < 85 ? 'bg-white text-black border-white font-semibold' : 'bg-[#171717] text-neutral-400 border-white/10'
+              focalY > 15 && focalY < 85 ? 'bg-slate-900 text-white border-white font-semibold' : 'bg-slate-100 text-slate-500 border-slate-200'
             }`}
           >
             Center
@@ -200,7 +200,7 @@ export default function VisualCanvas({
           <button
             onClick={() => setFocalY(100)}
             className={`px-2.5 py-1 rounded-full text-xs font-mono font-medium transition-all cursor-pointer border ${
-              focalY >= 85 ? 'bg-white text-black border-white font-semibold' : 'bg-[#171717] text-neutral-400 border-white/10'
+              focalY >= 85 ? 'bg-slate-900 text-white border-white font-semibold' : 'bg-slate-100 text-slate-500 border-slate-200'
             }`}
           >
             Bottom
@@ -210,7 +210,7 @@ export default function VisualCanvas({
 
       {/* Main Viewport Stage */}
       <div
-        className="w-full h-[260px] sm:h-[300px] [--canvas-max-h:195px] sm:[--canvas-max-h:230px] bg-[#000000] rounded-xl border border-white/[0.08] flex items-center justify-center p-3 sm:p-6 pb-8 sm:pb-9 relative overflow-hidden studio-grid-pattern touch-pan-y"
+        className="w-full h-[260px] sm:h-[300px] [--canvas-max-h:195px] sm:[--canvas-max-h:230px] bg-slate-50 rounded-xl border border-slate-200 flex items-center justify-center p-3 sm:p-6 pb-8 sm:pb-9 relative overflow-hidden studio-grid-pattern touch-pan-y"
       >
         {/* Scaled Canvas Frame */}
         <div
@@ -220,7 +220,7 @@ export default function VisualCanvas({
           } ${
             isResizing || isPanningImage
               ? 'border-white shadow-2xl scale-[1.01]'
-              : 'border-white/20 hover:border-white/40'
+              : 'border-slate-200 hover:border-slate-200'
           }`}
           style={{
             aspectRatio: `${numW1} / ${numH1}`,
@@ -245,25 +245,25 @@ export default function VisualCanvas({
 
           {/* Composition Grid */}
           {showGrid && (
-            <div className="absolute inset-0 grid grid-cols-3 grid-rows-3 pointer-events-none border border-white/10">
-              <div className="border-r border-b border-white/10"></div>
-              <div className="border-r border-b border-white/10"></div>
-              <div className="border-b border-white/10"></div>
-              <div className="border-r border-b border-white/10"></div>
-              <div className="border-r border-b border-white/10"></div>
-              <div className="border-b border-white/10"></div>
-              <div className="border-r border-white/10"></div>
-              <div className="border-r border-white/10"></div>
+            <div className="absolute inset-0 grid grid-cols-3 grid-rows-3 pointer-events-none border border-slate-200">
+              <div className="border-r border-b border-slate-200"></div>
+              <div className="border-r border-b border-slate-200"></div>
+              <div className="border-b border-slate-200"></div>
+              <div className="border-r border-b border-slate-200"></div>
+              <div className="border-r border-b border-slate-200"></div>
+              <div className="border-b border-slate-200"></div>
+              <div className="border-r border-slate-200"></div>
+              <div className="border-r border-slate-200"></div>
               <div></div>
             </div>
           )}
 
           {/* Canvas Center Overlay Badge */}
           <div className="absolute inset-0 bg-black/50 backdrop-blur-[1px] flex flex-col items-center justify-center pointer-events-none p-2 text-center">
-            <span className="px-2.5 py-1 rounded-full bg-[#171717] border border-white/15 text-white font-mono text-[11px] font-bold shadow-md mb-1">
+            <span className="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-900 font-mono text-[11px] font-bold shadow-md mb-1">
               {numW2} × {numH2} px
             </span>
-            <span className="text-[10px] text-neutral-300 font-mono font-semibold">
+            <span className="text-[10px] text-slate-600 font-mono font-semibold">
               {currentRatio.text} ({currentRatio.orientation})
             </span>
           </div>
@@ -280,16 +280,16 @@ export default function VisualCanvas({
             aria-valuemax={100000}
             aria-valuetext={`${numW2} pixels wide by ${numH2} pixels high`}
             title="Drag or use arrow keys to resize"
-            className="absolute bottom-1 right-1 w-8 h-8 sm:w-7 sm:h-7 bg-white hover:bg-neutral-200 text-black rounded-md flex items-center justify-center cursor-se-resize shadow-md transition-transform active:scale-95 z-10 touch-none focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="absolute bottom-1 right-1 w-8 h-8 sm:w-7 sm:h-7 bg-white hover:bg-slate-800 text-black rounded-md flex items-center justify-center cursor-se-resize shadow-md transition-transform active:scale-95 z-10 touch-none focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
             <Move className="w-3.5 h-3.5" />
           </button>
         </div>
 
         {/* Viewport Specs Footer */}
-        <div className="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[10px] text-neutral-400 font-mono pointer-events-none">
+        <div className="absolute bottom-2 left-3 right-3 flex items-center justify-between text-[10px] text-slate-500 font-mono pointer-events-none">
           <span className="flex items-center gap-1 truncate max-w-[70%]">
-            <Maximize2 className="w-3 h-3 text-neutral-300 flex-shrink-0" />
+            <Maximize2 className="w-3 h-3 text-slate-600 flex-shrink-0" />
             <span className="truncate">{uploadedImage ? 'Drag image up/down' : 'Drag corner to stretch'}</span>
           </span>
           <span>{focalY}%</span>
@@ -303,19 +303,19 @@ export default function VisualCanvas({
             <button
               onClick={() => setShowCompareModal(false)}
               aria-label="Close compare modal"
-              className="absolute top-4 right-4 p-1.5 rounded-full bg-white/10 text-neutral-400 hover:text-white active:scale-95 cursor-pointer"
+              className="absolute top-4 right-4 p-1.5 rounded-full bg-slate-100 text-slate-500 hover:text-slate-900 active:scale-95 cursor-pointer"
             >
               <X className="w-4 h-4" />
             </button>
 
-            <div className="flex items-center gap-2 text-white mb-4">
+            <div className="flex items-center gap-2 text-slate-900 mb-4">
               <Columns className="w-5 h-5 flex-shrink-0" />
-              <h2 className="text-base sm:text-lg font-bold text-white leading-tight font-sans">Ratio Comparison.</h2>
+              <h2 className="text-base sm:text-lg font-bold text-slate-900 leading-tight font-sans">Ratio Comparison.</h2>
             </div>
 
             {/* Target Select */}
             <div className="mb-4">
-              <label htmlFor="select-compare-target" className="text-xs text-neutral-300 font-medium block mb-1.5">Compare ({currentRatio.text}) With:</label>
+              <label htmlFor="select-compare-target" className="text-xs text-slate-600 font-medium block mb-1.5">Compare ({currentRatio.text}) With:</label>
               <select
                 id="select-compare-target"
                 aria-label="Select ratio to compare"
@@ -333,12 +333,12 @@ export default function VisualCanvas({
             </div>
 
             {/* Visual Side-by-Side Box Grid */}
-            <div className="grid grid-cols-2 gap-4 p-4 rounded-xl bg-[#000000] border border-white/[0.08] items-center justify-items-center">
+            <div className="grid grid-cols-2 gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 items-center justify-items-center">
               {/* Box A: Current */}
               <div className="flex flex-col items-center gap-2 w-full">
-                <span className="text-[11px] text-white font-mono font-bold">Your Ratio ({currentRatio.text})</span>
+                <span className="text-[11px] text-slate-900 font-mono font-bold">Your Ratio ({currentRatio.text})</span>
                 <div
-                  className="rounded-lg border border-white/30 bg-[#171717] flex items-center justify-center text-white text-xs font-mono font-bold shadow"
+                  className="rounded-lg border border-slate-200 bg-slate-100 flex items-center justify-center text-slate-900 text-xs font-mono font-bold shadow"
                   style={{
                     width: `${Math.min(140, Math.round(120 * (aspectRatioVal > 1 ? 1 : aspectRatioVal)))}px`,
                     height: `${Math.min(140, Math.round(120 / (aspectRatioVal > 1 ? aspectRatioVal : 1)))}px`
@@ -350,9 +350,9 @@ export default function VisualCanvas({
 
               {/* Box B: Target */}
               <div className="flex flex-col items-center gap-2 w-full">
-                <span className="text-[11px] text-neutral-400 font-mono font-bold">{compareTarget.name}</span>
+                <span className="text-[11px] text-slate-500 font-mono font-bold">{compareTarget.name}</span>
                 <div
-                  className="rounded-lg border border-white/20 bg-[#0a0a0a] flex items-center justify-center text-neutral-300 text-xs font-mono font-bold shadow"
+                  className="rounded-lg border border-slate-200 bg-white flex items-center justify-center text-slate-600 text-xs font-mono font-bold shadow"
                   style={{
                     width: `${Math.min(140, Math.round(120 * (compareTarget.ratioW / compareTarget.ratioH > 1 ? 1 : compareTarget.ratioW / compareTarget.ratioH)))}px`,
                     height: `${Math.min(140, Math.round(120 / (compareTarget.ratioW / compareTarget.ratioH > 1 ? compareTarget.ratioW / compareTarget.ratioH : 1)))}px`

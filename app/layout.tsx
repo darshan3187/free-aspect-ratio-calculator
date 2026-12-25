@@ -95,7 +95,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#000000",
+  themeColor: "#f8fafc",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -107,7 +107,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <head>
         <Script id="google-analytics-deferred" strategy="afterInteractive">
           {`
@@ -132,7 +132,7 @@ export default function RootLayout({
         </Script>
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} bg-[#000000] text-[#a1a1a1] antialiased selection:bg-white selection:text-black min-h-screen flex flex-col justify-between`}
+        className={`${geistSans.variable} ${geistMono.variable} bg-slate-50 text-slate-600 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col justify-between`}
       >
         <div className="relative min-h-screen flex flex-col justify-between">
           <div className="hero-mesh-bg" />

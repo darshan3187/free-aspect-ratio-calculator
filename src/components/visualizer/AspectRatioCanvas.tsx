@@ -34,13 +34,13 @@ export function AspectRatioCanvas({
   const posY = (maxH - renderH) / 2;
 
   return (
-    <div className="w-full bg-neutral-900 border border-neutral-800 rounded-xl p-6 flex flex-col items-center justify-center shadow-inner">
-      <div className="text-xs font-mono tracking-wider text-neutral-400 uppercase mb-3 flex items-center gap-2">
+    <div className="w-full bg-white border border-slate-200 rounded-xl p-6 flex flex-col items-center justify-center shadow-inner">
+      <div className="text-xs font-mono tracking-wider text-slate-500 uppercase mb-3 flex items-center gap-2">
         <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
         {title} ({ratioWidth}:{ratioHeight})
       </div>
 
-      <div className="relative w-full max-w-[340px] h-[240px] flex items-center justify-center bg-neutral-950/80 rounded-lg overflow-hidden border border-neutral-800/80 shadow-2xl">
+      <div className="relative w-full max-w-[340px] h-[240px] flex items-center justify-center bg-slate-50 rounded-lg overflow-hidden border border-slate-200 shadow-2xl">
         <svg
           viewBox={`0 0 ${maxW} ${maxH}`}
           className="w-full h-full p-2"
@@ -118,7 +118,7 @@ export function AspectRatioCanvas({
         </svg>
       </div>
 
-      <div className="mt-4 flex items-center justify-between w-full text-xs text-neutral-400 font-mono">
+      <div className="mt-4 flex items-center justify-between w-full text-xs text-slate-500 font-mono">
         <span>Scale Ratio: {(ratioWidth / ratioHeight).toFixed(4)}</span>
         <span>Orientation: {ratioWidth >= ratioHeight ? 'Landscape' : 'Portrait'}</span>
       </div>

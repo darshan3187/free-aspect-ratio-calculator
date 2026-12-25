@@ -22,25 +22,25 @@ export default function FaqSection() {
   ];
 
   return (
-    <div className="studio-card rounded-2xl p-4 sm:p-6 md:p-8 mb-8 sm:mb-12 border border-white/[0.08] relative">
+    <div className="studio-card rounded-2xl p-4 sm:p-6 md:p-8 mb-8 sm:mb-12 border border-slate-200 relative">
       <div className="flex items-center gap-3 mb-5 sm:mb-6">
-        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#171717] border border-white/10 flex-shrink-0 flex items-center justify-center text-white shadow-md">
-          <HelpCircle className="w-4 h-4 sm:w-5 sm:h-5 text-neutral-300" />
+        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-100 border border-slate-200 flex-shrink-0 flex items-center justify-center text-slate-900 shadow-md">
+          <HelpCircle className="w-4 h-4 sm:w-5 sm:h-5 text-slate-600" />
         </div>
         <div>
-          <h2 className="text-lg sm:text-xl font-bold text-white tracking-display-lg leading-tight font-sans">Aspect Ratio Guide & FAQ.</h2>
+          <h2 className="text-lg sm:text-xl font-bold text-slate-900 tracking-display-lg leading-tight font-sans">Aspect Ratio Guide & FAQ.</h2>
           <p className="text-[11px] sm:text-xs text-[#888888] font-sans">Everything you need to know about scaling graphics and video</p>
         </div>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
         {faqs.map((faq, idx) => (
-          <div key={idx} className="bg-[#000000] rounded-xl p-4 sm:p-5 border border-white/[0.08]">
-            <h3 className="text-xs sm:text-sm font-semibold text-white mb-2 flex items-start gap-2 font-sans">
-              <Sparkles className="w-4 h-4 text-neutral-400 flex-shrink-0 mt-0.5" />
+          <div key={idx} className="bg-slate-50 rounded-xl p-4 sm:p-5 border border-slate-200">
+            <h3 className="text-xs sm:text-sm font-semibold text-slate-900 mb-2 flex items-start gap-2 font-sans">
+              <Sparkles className="w-4 h-4 text-slate-500 flex-shrink-0 mt-0.5" />
               <span className="leading-snug">{faq.q}</span>
             </h3>
-            <p className="text-[11px] sm:text-xs text-neutral-300 leading-relaxed font-sans font-normal">
+            <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed font-sans font-normal">
               {faq.a}
             </p>
           </div>

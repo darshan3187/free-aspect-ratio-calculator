@@ -19,25 +19,25 @@ export default function ContactForm() {
 
   if (submitted) {
     return (
-      <div className="p-6 rounded-xl bg-[#171717] border border-white/10 text-center space-y-3">
-        <div className="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center mx-auto">
+      <div className="p-6 rounded-xl bg-slate-100 border border-slate-200 text-center space-y-3">
+        <div className="w-10 h-10 rounded-full bg-slate-900 text-white flex items-center justify-center mx-auto">
           <Check className="w-5 h-5 font-bold" />
         </div>
-        <h2 className="text-lg font-bold text-white font-sans">Message Draft Prepared!</h2>
-        <p className="text-xs text-neutral-300 font-sans max-w-sm mx-auto">
+        <h2 className="text-lg font-bold text-slate-900 font-sans">Message Draft Prepared!</h2>
+        <p className="text-xs text-slate-600 font-sans max-w-sm mx-auto">
           Thank you for contacting Aspect Ratio Calculator. If your email client did not open automatically, you can write to us directly at:
         </p>
         <div className="py-1">
           <a
             href="mailto:contact@freeaspectratiocalculator.online"
-            className="text-xs font-mono text-white underline hover:text-blue-400"
+            className="text-xs font-mono text-slate-900 underline hover:text-blue-600"
           >
             contact@freeaspectratiocalculator.online
           </a>
         </div>
         <button
           onClick={() => { setSubmitted(false); setMessage(''); }}
-          className="mt-2 px-4 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-mono text-xs transition-colors cursor-pointer"
+          className="mt-2 px-4 py-1.5 rounded-full bg-slate-100 hover:bg-white/20 text-slate-900 font-mono text-xs transition-colors cursor-pointer"
         >
           Send Another Message
         </button>
@@ -49,7 +49,7 @@ export default function ContactForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-4 text-xs font-sans">
       <div>
-        <label htmlFor="contact-email" className="block font-semibold text-neutral-200 mb-1.5">
+        <label htmlFor="contact-email" className="block font-semibold text-slate-800 mb-1.5">
           Your Email Address
         </label>
         <input
@@ -64,7 +64,7 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="contact-subject" className="block font-semibold text-neutral-200 mb-1.5">
+        <label htmlFor="contact-subject" className="block font-semibold text-slate-800 mb-1.5">
           Subject Category
         </label>
         <select
@@ -81,7 +81,7 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="contact-message" className="block font-semibold text-neutral-200 mb-1.5">
+        <label htmlFor="contact-message" className="block font-semibold text-slate-800 mb-1.5">
           Message Detail
         </label>
         <textarea
@@ -97,7 +97,7 @@ export default function ContactForm() {
 
       <button
         type="submit"
-        className="w-full py-3 rounded-full bg-white text-black hover:bg-neutral-200 font-semibold text-xs transition-all active:scale-98 cursor-pointer flex items-center justify-center gap-2 shadow-md"
+        className="w-full py-3 rounded-full bg-slate-900 text-white hover:bg-slate-800 font-semibold text-xs transition-all active:scale-98 cursor-pointer flex items-center justify-center gap-2 shadow-md"
       >
         <Send className="w-3.5 h-3.5" />
         <span>Submit Message</span>

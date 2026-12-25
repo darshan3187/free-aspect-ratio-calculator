@@ -22,6 +22,7 @@ export default function RatioCraftApp() {
   const [uploadedImage, setUploadedImage] = useState(null);
   const [roundingOccurred, setRoundingOccurred] = useState(false);
   const [showQuickGuide, setShowQuickGuide] = useState(false);
+  const [activeStudioTab, setActiveStudioTab] = useState('presets');
 
   // Subject / Face Framing States
   const [focalX, setFocalX] = useState(50);
@@ -30,14 +31,9 @@ export default function RatioCraftApp() {
 
   const isInitialMount = useRef(true);
 
-  // Parse URL Parameters & Screen Size on Mount
+  // Parse URL Parameters on Mount
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      // Show guide by default only on larger screens (>= 1024px) to protect mobile above-the-fold
-      if (window.innerWidth >= 1024) {
-        setShowQuickGuide(true);
-      }
-
       const params = new URLSearchParams(window.location.search);
       const paramW1 = params.get('w1');
       const paramH1 = params.get('h1');
@@ -124,10 +120,19 @@ export default function RatioCraftApp() {
     <div className="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-6">
       {/* Header Bar */}
       <CalculatorHeader
-        isHome={true}
         showGuide={showQuickGuide}
         onToggleGuide={() => setShowQuickGuide(!showQuickGuide)}
       />
+
+      {/* Clean Minimal Hero Heading */}
+      <div className="mb-6">
+        <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-slate-900 font-sans">
+          Aspect Ratio Calculator
+        </h1>
+        <p className="text-sm sm:text-base text-slate-600 mt-1.5 max-w-2xl">
+          Instantly calculate aspect ratios, resize pixels without distortion, and convert dimensions for video, social media, and print.
+        </p>
+      </div>
 
       {/* Interactive Quick Start Help Banner */}
       {showQuickGuide && (
@@ -175,16 +180,55 @@ export default function RatioCraftApp() {
             fitMode={fitMode} setFitMode={setFitMode}
           />
 
-          <PresetsGrid onSelectPreset={handlePresetSelect} />
+          {/* Simple Tabbed Workspace Tools */}
+          <div className="space-y-4">
+            <div className="flex items-center gap-1.5 p-1 bg-white rounded-xl border border-slate-200 w-fit">
+              <button
+                type="button"
+                onClick={() => setActiveStudioTab('presets')}
+                className={`px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all cursor-pointer ${
+                  activeStudioTab === 'presets'
+                    ? 'bg-slate-900 text-white font-semibold shadow-sm'
+                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
+                }`}
+              >
+                Quick Presets
+              </button>
+              <button
+                type="button"
+                onClick={() => setActiveStudioTab('scale')}
+                className={`px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all cursor-pointer ${
+                  activeStudioTab === 'scale'
+                    ? 'bg-slate-900 text-white font-semibold shadow-sm'
+                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
+                }`}
+              >
+                Scale Table
+              </button>
+              <button
+                type="button"
+                onClick={() => setActiveStudioTab('code')}
+                className={`px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all cursor-pointer ${
+                  activeStudioTab === 'code'
+                    ? 'bg-slate-900 text-white font-semibold shadow-sm'
+                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
+                }`}
+              >
+                CSS &amp; Code
+              </button>
+            </div>
 
-          <ScaleTable w1={w1} h1={h1} />
-
-          <CodeExporter
-            w1={w1} h1={h1}
-            w2={w2} h2={h2}
-            focalX={focalX} focalY={focalY}
-            fitMode={fitMode}
-          />
+            {activeStudioTab === 'presets' && <PresetsGrid onSelectPreset={handlePresetSelect} />}
+            {activeStudioTab === 'scale' && <ScaleTable w1={w1} h1={h1} />}
+            {activeStudioTab === 'code' && (
+              <CodeExporter
+                w1={w1} h1={h1}
+                w2={w2} h2={h2}
+                focalX={focalX} focalY={focalY}
+                fitMode={fitMode}
+              />
+            )}
+          </div>
         </div>
       </div>
     </div>

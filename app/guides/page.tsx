@@ -53,7 +53,7 @@ export default function GuidesHubPage() {
   };
 
   return (
-    <div className="min-h-screen bg-neutral-950 text-neutral-100 font-sans">
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
@@ -71,26 +71,26 @@ export default function GuidesHubPage() {
         <CalculatorHeader />
 
         {/* Header */}
-        <header className="border-b border-neutral-800 bg-neutral-900/50 py-12 px-4 sm:px-6 lg:px-8 rounded-2xl mb-8">
+        <header className="border-b border-slate-200 bg-white py-12 px-4 sm:px-6 lg:px-8 rounded-2xl mb-8">
           <div className="max-w-4xl mx-auto text-center space-y-4">
-            <nav className="text-xs font-mono text-neutral-300 mb-2 flex items-center justify-center gap-2">
-              <Link href="/" className="hover:text-blue-400 transition-colors">
+            <nav className="text-xs font-mono text-slate-600 mb-2 flex items-center justify-center gap-2">
+              <Link href="/" className="hover:text-blue-600 transition-colors">
                 Home
               </Link>
               <span>/</span>
-              <span className="text-neutral-200">Guides Knowledge Hub</span>
+              <span className="text-slate-800">Guides Knowledge Hub</span>
             </nav>
 
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-white via-neutral-200 to-neutral-400 bg-clip-text text-transparent font-sans">
               Aspect Ratio & Resolution Guides Hub
             </h1>
-            <p className="text-base sm:text-lg text-neutral-300 max-w-3xl mx-auto leading-relaxed">
+            <p className="text-base sm:text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
               Explore our comprehensive technical knowledge base covering display resolutions, social media sizing, cinematic formats, photography composition, UI design, and print standards.
             </p>
-            <div className="flex flex-wrap items-center justify-center gap-3 text-xs font-mono text-neutral-300 pt-2">
-              <span className="bg-neutral-800 px-3 py-1 rounded-full border border-neutral-700">{ARTICLES_DATA.length} Technical Guides</span>
-              <span className="bg-neutral-800 px-3 py-1 rounded-full border border-neutral-700">10 Topic Hubs</span>
-              <span className="bg-neutral-800 px-3 py-1 rounded-full border border-neutral-700">100% Free & Open</span>
+            <div className="flex flex-wrap items-center justify-center gap-3 text-xs font-mono text-slate-600 pt-2">
+              <span className="bg-slate-100 px-3 py-1 rounded-full border border-slate-300">{ARTICLES_DATA.length} Technical Guides</span>
+              <span className="bg-slate-100 px-3 py-1 rounded-full border border-slate-300">10 Topic Hubs</span>
+              <span className="bg-slate-100 px-3 py-1 rounded-full border border-slate-300">100% Free & Open</span>
             </div>
           </div>
         </header>

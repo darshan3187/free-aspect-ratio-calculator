@@ -28,10 +28,10 @@ export default function CodeExporter({ w1, h1, w2, h2, focalX = 50, focalY = 50,
   return (
     <div className="studio-card p-4 sm:p-6 mb-6">
       {/* Title & Copy Button */}
-      <div className="flex flex-wrap items-center justify-between gap-3 pb-3.5 mb-4 border-b border-white/[0.08]">
+      <div className="flex flex-wrap items-center justify-between gap-3 pb-3.5 mb-4 border-b border-slate-200">
         <div className="flex items-center gap-2">
-          <Code2 className="w-4 h-4 text-neutral-300 flex-shrink-0" />
-          <h2 className="text-xs sm:text-sm font-semibold text-white uppercase tracking-wider font-sans">Developer Code Generator</h2>
+          <Code2 className="w-4 h-4 text-slate-600 flex-shrink-0" />
+          <h2 className="text-xs sm:text-sm font-semibold text-slate-900 uppercase tracking-wider font-sans">Developer Code Generator</h2>
         </div>
 
         {/* Vercel Pill Copy Button */}
@@ -41,7 +41,7 @@ export default function CodeExporter({ w1, h1, w2, h2, focalX = 50, focalY = 50,
           className={`px-3.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all active:scale-95 cursor-pointer ${
             copied
               ? 'bg-emerald-500 text-white shadow-md'
-              : 'bg-white text-black hover:bg-neutral-200 shadow-md'
+              : 'bg-slate-900 text-white hover:bg-slate-800 shadow-md'
           }`}
         >
           {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -51,7 +51,7 @@ export default function CodeExporter({ w1, h1, w2, h2, focalX = 50, focalY = 50,
 
       {/* Vercel DESIGN.md tab-ghost Pill Row */}
       <div className="w-full overflow-x-auto no-scrollbar mb-3 pb-0.5">
-        <div className="flex items-center gap-1 p-1 bg-[#000000] rounded-full border border-white/[0.08] min-w-max">
+        <div className="flex items-center gap-1 p-1 bg-slate-50 rounded-full border border-slate-200 min-w-max">
           {tabs.map(tab => (
             <button
               key={tab.id}
@@ -59,8 +59,8 @@ export default function CodeExporter({ w1, h1, w2, h2, focalX = 50, focalY = 50,
               aria-label={`Select ${tab.label} code tab`}
               className={`px-3 py-1 rounded-full text-xs font-mono font-medium whitespace-nowrap transition-all active:scale-95 cursor-pointer ${
                 activeTab === tab.id
-                  ? 'bg-white text-black font-semibold shadow-sm'
-                  : 'text-neutral-400 hover:text-white'
+                  ? 'bg-slate-900 text-white font-semibold shadow-sm'
+                  : 'text-slate-500 hover:text-slate-900'
               }`}
             >
               {tab.label}
@@ -70,8 +70,8 @@ export default function CodeExporter({ w1, h1, w2, h2, focalX = 50, focalY = 50,
       </div>
 
       {/* Code Snippet Box */}
-      <div className="relative rounded-xl bg-[#000000] border border-white/[0.1] p-3.5 sm:p-4 font-mono text-xs text-neutral-200 overflow-x-auto shadow-inner">
-        <pre className="whitespace-pre-wrap leading-relaxed min-w-0 font-mono text-neutral-200">{currentCode}</pre>
+      <div className="relative rounded-xl bg-slate-50 border border-slate-200 p-3.5 sm:p-4 font-mono text-xs text-slate-800 overflow-x-auto shadow-inner">
+        <pre className="whitespace-pre-wrap leading-relaxed min-w-0 font-mono text-slate-800">{currentCode}</pre>
       </div>
     </div>
   );
