@@ -320,6 +320,58 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Pixel Density (PPI) by Monitor Size",
+        "paragraphs": [
+          "Sharpness depends on both resolution and physical screen size. A 27-inch 1080p monitor drops to 82 PPI where individual pixels become visible at desk distance, while 1440p at 27 inches hits the 109 PPI macOS/Windows sweet spot for 100% native UI scaling."
+        ],
+        "table": {
+          "headers": [
+            "Screen Size",
+            "1080p (FHD)",
+            "1440p (QHD)",
+            "4K (UHD)",
+            "Recommended Pick"
+          ],
+          "rows": [
+            [
+              "24 inches",
+              "92 PPI",
+              "122 PPI",
+              "184 PPI",
+              "1080p for budget / esports"
+            ],
+            [
+              "27 inches",
+              "82 PPI",
+              "109 PPI",
+              "163 PPI",
+              "1440p for balanced gaming + work"
+            ],
+            [
+              "32 inches",
+              "69 PPI",
+              "92 PPI",
+              "138 PPI",
+              "4K UHD for crisp text & media"
+            ],
+            [
+              "42–48 inches",
+              "46–52 PPI",
+              "61–70 PPI",
+              "92–105 PPI",
+              "4K UHD minimum"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Hardware & Bandwidth Requirements",
+        "paragraphs": [
+          "Moving from 1080p to 1440p requires 78% more GPU shading work per frame; jumping to 4K requires 400% of 1080p. For competitive shooters targeting 165–240 fps, 1440p with DisplayPort 1.4 or HDMI 2.1 offers high clarity without extreme GPU cost."
+        ]
+      }
     ]
   },
 
@@ -940,6 +992,20 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "How LinkedIn Crops Images Across Mobile & Desktop",
+        "paragraphs": [
+          "On mobile feeds, vertical 4:5 (1080×1350) single images and PDF document carousels occupy up to 50% more vertical screen area than 1.91:1 landscape link cards. Avoid taller 9:16 images for static posts because LinkedIn crops tall images in the collapsed feed preview."
+        ],
+        "formula": "PDF Carousel Slide (4:5): 1080 × 1350 px (exports crisp at 150–200 DPI)\nPersonal Profile Banner (4:1): 1584 × 396 px (keep avatar zone bottom-left clear)\nCompany Page Banner (~5.9:1): 1128 × 191 px"
+      },
+      {
+        "heading": "Quick Export Checklist for LinkedIn Carousels",
+        "paragraphs": [
+          "Design every carousel slide on an identical 1080×1350 artboard, leave at least 64px outer padding so swipe arrows never obscure text, and export as a single compressed PDF under 10 MB with embedded vector fonts for razor-sharp mobile zooming."
+        ]
+      }
     ]
   },
 
@@ -969,6 +1035,21 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
             ['IMAX 70mm (15-perf)', '1.43:1', '1.43:1', 'N/A (Analog 70mm)', '~12,000 × 8,500 equivalent']
           ]
         }
+      },
+      {
+        heading: 'How Each Aspect Ratio Displays on a 16:9 Home TV',
+        paragraphs: [
+          'Consumer televisions and laptops use a fixed 16:9 (1.78:1) panel. When a wider theatrical master such as 2.39:1 plays on a 3840×2160 screen, only 1606 vertical pixels contain active picture; the remaining 554 pixels are split evenly into 277px top and bottom letterbox bars.',
+          'Conversely, taller formats like 1.43:1 IMAX or 1.37:1 Academy fill all 2160 vertical pixels and place vertical pillarbox bars on the left and right edges.'
+        ],
+        formula: 'Active Height on 4K (3840px wide) at 2.39:1 = 3840 ÷ 2.39 ≈ 1607 px\nLetterbox Padding = 2160 - 1607 = 553 px total (~277 px top + ~277 px bottom)\nActive Width on 4K (2160px tall) at 1.37:1 = 2160 × 1.37 ≈ 2959 px\nPillarbox Padding = 3840 - 2959 = 881 px total (~440 px left + ~440 px right)'
+      },
+      {
+        heading: 'Choosing a Ratio for Narrative Storytelling',
+        paragraphs: [
+          'Wider ratios (2.00:1 Univisium and 2.39:1 Scope) naturally emphasize horizontal geography, ensemble blocking, and vehicles moving across the frame, making them popular for thrillers, sci-fi, and westerns.',
+          'Taller ratios (1.33:1, 1.43:1, and 1.66:1) bring ceilings, skies, and tight portrait headshots closer to the viewer, creating intimacy or architectural scale that gets cropped away in wide Scope framing.'
+        ]
       }
     ]
   },
@@ -1016,6 +1097,21 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
         paragraphs: [
           'In traditional 16:9 recording, converting to vertical 9:16 requires discarding over 68% of the horizontal resolution. With Open Gate (3:2 sensor), the center 9:16 crop retains significantly more vertical sensor resolution:',
           'A 6K Open Gate capture (6000×4000) allows cutting a pristine 4K 16:9 master (3840×2160) and a native 4K vertical master (2160×3840) from the exact same recorded take.'
+        ],
+        table: {
+          headers: ['Capture Mode', 'Source Pixels', '16:9 Horizontal Crop', '9:16 Vertical Crop', 'Retained Area (9:16)'],
+          rows: [
+            ['Standard 4K 16:9', '3840 × 2160', '3840 × 2160 (8.29 MP)', '1215 × 2160 (2.62 MP)', '31.6%'],
+            ['6K Open Gate (3:2)', '6000 × 4000', '6000 × 3375 (20.25 MP)', '2250 × 4000 (9.00 MP)', '37.5% (3.4× sharper)'],
+            ['4:3 Open Gate', '5760 × 4320', '5760 × 3240 (18.66 MP)', '2430 × 4320 (10.50 MP)', '42.2% (4.0× sharper)']
+          ]
+        }
+      },
+      {
+        heading: 'Practical Trade-Offs Before Enabling Open Gate',
+        paragraphs: [
+          'Because Open Gate writes more vertical pixels per frame, data rates increase by 20–35% and rolling-shutter readout can be slightly slower on non-stacked sensors. Check whether your camera limits frame rates (for example, capping Open Gate at 24/30 fps instead of 60 fps).',
+          'When framing on set, enable custom center frame-line overlays for both 16:9 and 9:16 simultaneously so actors, microphones, and product labels stay safely inside the shared central box.'
         ]
       }
     ]
@@ -1048,6 +1144,14 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Setting Up Monitoring Desqueeze on Set",
+        "paragraphs": [
+          "Most modern cinema monitors and mirrorless cameras include built-in 1.33×, 1.5×, 1.8×, and 2.0× desqueeze overlays so cinematographers frame properly while shooting. Always match the desqueeze factor in your NLE timeline pixel-aspect-ratio settings rather than manually stretching percentages."
+        ],
+        "formula": "Final Width = Recorded Width × Squeeze Factor\nExample (4096×3072 @ 1.8×): 4096 × 1.8 = 7373×3072 → 2.40:1 Scope"
+      }
     ]
   },
 
@@ -1078,6 +1182,14 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Shutter Angle & Motion Blur Guidelines",
+        "paragraphs": [
+          "Aspect ratio affects perceived motion speed: wide 2.39:1 frames make horizontal camera pans feel faster than 4:3 frames because objects cross a larger pixel width. Using the 180-degree shutter rule (shutter speed ≈ 1 / (2 × FPS)) keeps motion blur natural across every frame format."
+        ],
+        "formula": "24 fps Cinema → 1/48s (or 1/50s) shutter speed\n30 fps Social → 1/60s shutter speed\n60 fps Gaming/Sports → 1/120s shutter speed"
+      }
     ]
   },
 
@@ -1106,6 +1218,14 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
             ['16:9', 'Cinema cameras, Drone video', 'Cinematic widescreen environmental scale.', 'Golden spiral, environmental portraits.']
           ]
         }
+      }
+    ,
+      {
+        "heading": "Crop Factor vs. Native Sensor Resolution Retention",
+        "paragraphs": [
+          "Switching your camera menu to 16:9 JPEG crop discards 15.6% of vertical sensor pixels on a 3:2 camera (or 25% on a 4:3 camera). Always shoot RAW at the full native sensor aspect ratio so you can crop cleanly to 16:9, 4:5, or 1:1 later without losing headroom."
+        ],
+        "formula": "3:2 Full Frame (6000×4000 = 24 MP) → 16:9 Crop = 6000×3375 (20.25 MP, -15.6%)\n4:3 MFT (5184×3888 = 20.1 MP) → 16:9 Crop = 5184×2916 (15.1 MP, -25.0%)"
       }
     ]
   },
@@ -1137,6 +1257,14 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Digital Medium Format vs. 120 Roll Film",
+        "paragraphs": [
+          "Modern digital medium format cameras (Fujifilm GFX 100S, Hasselblad X2D) use a 43.8×32.9mm sensor with a native 4:3 aspect ratio—virtually identical to 6×4.5 film. Most include in-camera 65:24 (XPan) and 1:1 (6×6) framing guides for creative composition."
+        ],
+        "formula": "6×4.5 → 56×41.5 mm (1.35:1, ~4:3)\n6×6 → 56×56 mm (1.00:1 Square)\n6×7 → 56×70 mm (1.25:1, exact 8×10 match)\n6×9 → 56×84 mm (1.50:1, exact 3:2 match)"
+      }
     ]
   },
 
@@ -1154,7 +1282,25 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
       {
         heading: 'Selecting the Best Ratio for Your Street Style',
         paragraphs: [
-          'Environmental street photographers capturing candid street geometry thrive with 3:2 full frame. Photographers focusing on intimate street portraits or architectural symmetry frequently prefer 4:3 or 1:1 to eliminate distracting street edge clutter.'
+          'Environmental street photographers capturing candid street geometry thrive with 3:2 full frame. Photographers focusing on intimate street portraits or architectural symmetry frequently prefer 4:3 or 1:1 to eliminate distracting street edge clutter.',
+          'Pairing focal length with aspect ratio matters just as much: a 28mm lens in 4:3 feels close to a 35mm lens vertically while trimming wide-angle distortion at the far left and right edges.'
+        ],
+        table: {
+          headers: ['Aspect Ratio', 'Decimal', 'Classic Camera Heritage', 'Best Street Composition', 'Print Fit (No Crop)'],
+          rows: [
+            ['3:2', '1.50:1', '35mm Leica M / DSLR Full Frame', 'Layered scenes, walking direction, motion', '4×6", 8×12", 12×18"'],
+            ['4:3', '1.33:1', 'Micro Four Thirds / Rangefinder', 'Tighter urban portraits, doorways, vertical height', '9×12", 12×16"'],
+            ['1:1', '1.00:1', '6×6 Rolleiflex / Hasselblad', 'Symmetry, shadows, central geometric isolation', '8×8", 12×12", 20×20"'],
+            ['4:5', '0.80:1', '8×10 Large Format / Vertical', 'Tall facades, stairwells, mobile feed storytelling', '8×10", 16×20"'],
+            ['65:24 (XPan)', '2.71:1', 'Hasselblad XPan Panoramic', 'Wide intersections, billboards, cinematic silhouettes', 'Custom panoramic frame']
+          ]
+        }
+      },
+      {
+        heading: 'Post-Processing Crop Math for 3:2 Street Masters',
+        paragraphs: [
+          'If you shoot a 24 MP 3:2 RAW file (6000×4000), cropping to 4:3 retains 5333×4000 pixels (21.3 MP — only an 11% width loss). Cropping to 1:1 retains 4000×4000 pixels (16 MP), which is still plenty for a crisp 13.3×13.3-inch print at 300 DPI.',
+          'Avoid locking your viewfinder to 16:9 during street walks unless delivering video; shooting full 3:2 or 4:3 preserves top and bottom pixels so you can level tilted horizons without cutting off feet or rooftops.'
         ]
       }
     ]
@@ -1186,6 +1332,13 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Multi-Row Panoramic Stitching Best Practices",
+        "paragraphs": [
+          "Overlap each vertical frame by 30–40% horizontally so stitching software has plenty of stars and ridge details to align cleanly. Shoot in manual focus, manual white balance, and fixed exposure across all panels to prevent visible seam gradients in the night sky."
+        ]
+      }
     ]
   },
 
@@ -1213,6 +1366,14 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
             ['Modern Ultrabook / MacBook', '16:10', '1920 × 1200 px', '2560 × 1600 px']
           ]
         }
+      }
+    ,
+      {
+        "heading": "Converting Legacy 4:3 Decks to 16:9 Cleanly",
+        "paragraphs": [
+          "In PowerPoint or Keynote, switching a 4:3 deck to 16:9 offers two modes: \"Maximize\" (keeps text readable but may clip edges) or \"Ensure Fit\" (shrinks slides uniformly leaving empty side margins). Re-anchoring charts across the extra 3.33 inches of width yields cleaner data comparisons."
+        ],
+        "formula": "PowerPoint 4:3 Slide: 10.00\" × 7.50\" (1.333:1)\nPowerPoint 16:9 Widescreen: 13.333\" × 7.50\" (+33.3% extra horizontal width)"
       }
     ]
   },
@@ -1244,6 +1405,13 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
             ['Large Mobile Banner', '320 × 100 px', '16:5 (3.2:1)', 'Mobile top banner unit']
           ]
         }
+      }
+    ,
+      {
+        "heading": "High-DPI Retina Exports for Display Ads",
+        "paragraphs": [
+          "Always export display ad creative at 2× pixel dimensions (e.g., 600×500 for a 300×250 slot, 1456×180 for a 728×90 leaderboard) using WebP or optimized PNG so brand typography stays sharp on retina laptops and smartphones while staying under Google Ads’ 150 KB file-size limit."
+        ]
       }
     ]
   },
@@ -1296,6 +1464,47 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
         ],
         codeSnippet: `<!-- Maintain Aspect Ratio, center and fit (contain) -->\n<svg viewBox="0 0 100 50" preserveAspectRatio="xMidYMid meet">\n  <rect width="100" height="50" fill="#3b82f6"/>\n</svg>\n\n<!-- Maintain Aspect Ratio, center and fill (cover/crop) -->\n<svg viewBox="0 0 100 50" preserveAspectRatio="xMidYMid slice">\n  <circle cx="50" cy="25" r="25" fill="#10b981"/>\n</svg>\n\n<!-- Disable Aspect Ratio, stretch to fill (distortion) -->\n<svg viewBox="0 0 100 50" preserveAspectRatio="none">\n  <path d="..." />\n</svg>`
       }
+    ,
+      {
+        "heading": "Common preserveAspectRatio Values Explained",
+        "paragraphs": [
+          "Use `meet` (default) for logos, icons, and charts where clipping is unacceptable. Use `slice` for full-bleed decorative hero textures where filling the viewport completely matters more than showing outer corners. Reserve `none` strictly for abstract horizontal dividers."
+        ],
+        "table": {
+          "headers": [
+            "Attribute Value",
+            "Behavior",
+            "CSS Equivalent",
+            "Best Use Case"
+          ],
+          "rows": [
+            [
+              "xMidYMid meet",
+              "Scales uniformly, fits inside box",
+              "object-fit: contain",
+              "Logos, icons, technical diagrams"
+            ],
+            [
+              "xMidYMid slice",
+              "Scales uniformly, fills & crops",
+              "object-fit: cover",
+              "Hero backgrounds & wave textures"
+            ],
+            [
+              "xMinYMid meet",
+              "Left-aligned uniform fit",
+              "object-position: left",
+              "Header wordmarks"
+            ],
+            [
+              "none",
+              "Stretches independently",
+              "object-fit: fill",
+              "Avoid for logos or circles"
+            ]
+          ]
+        }
+      }
     ]
   },
 
@@ -1326,6 +1535,14 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Print Paperback Spine Width Formula",
+        "paragraphs": [
+          "Full paperback wrap covers must include Back Cover + Spine + Front Cover + 0.125\" bleed on all four outer edges. Spine width grows with page count and paper thickness: multiply page count by 0.002252\" (white B&W paper) or 0.0025\" (cream paper) before exporting the full print PDF."
+        ],
+        "formula": "6×9\" Paperback (300 pages, cream paper):\nSpine = 300 × 0.0025 = 0.75\"\nTotal Width = 0.125 + 6 + 0.75 + 6 + 0.125 = 13.00\"\nTotal Height = 0.125 + 9 + 0.125 = 9.25\""
+      }
     ]
   },
 
@@ -1355,6 +1572,13 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
             ['Sony Xperia 1 V', '3840 × 1644 px', '21:9', '411 × 960 dp (@4x)']
           ]
         }
+      }
+    ,
+      {
+        "heading": "Safe Area Insets for Notches, Dynamic Island & Home Bars",
+        "paragraphs": [
+          "Modern smartphones clip corners and reserve top/bottom regions for status bars and gesture indicators. Never hardcode fixed heights assuming a 16:9 viewport; use CSS `env(safe-area-inset-top)` and `env(safe-area-inset-bottom)` alongside fluid `min-h-[100dvh]` layouts."
+        ]
       }
     ]
   },
@@ -1407,6 +1631,47 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
         ],
         codeSnippet: `/* Modern, clean, zero-CLS responsive image container */\n.responsive-media {\n  width: 100%;\n  height: auto;\n  aspect-ratio: 16 / 9;\n  object-fit: cover;\n}\n\n/* Square avatar card */\n.user-avatar {\n  width: 64px;\n  aspect-ratio: 1 / 1;\n  border-radius: 50%;\n}`
       }
+    ,
+      {
+        "heading": "Browser Compatibility & Intrinsic Override Rules",
+        "paragraphs": [
+          "CSS `aspect-ratio` is supported natively across 97%+ of browsers worldwide (Chrome, Safari, Firefox, Edge). When placed on an `<img>` alongside `width: 100%` and `height: auto`, the browser reserves exact vertical height before download starts, keeping Cumulative Layout Shift (CLS) at 0.00."
+        ],
+        "table": {
+          "headers": [
+            "Pattern",
+            "Prevents CLS?",
+            "Responsive?",
+            "Recommended For"
+          ],
+          "rows": [
+            [
+              "aspect-ratio: 16 / 9;",
+              "Yes (CLS = 0)",
+              "Yes",
+              "Modern cards, video players, heroes"
+            ],
+            [
+              "width + height HTML attrs",
+              "Yes (CLS = 0)",
+              "With height: auto",
+              "Blog images & editorial illustrations"
+            ],
+            [
+              "padding-top: 56.25% hack",
+              "Yes (CLS = 0)",
+              "Yes",
+              "Legacy IE11 compatibility only"
+            ],
+            [
+              "No dimensions set",
+              "No (CLS > 0.25)",
+              "Unpredictable",
+              "Never use in production"
+            ]
+          ]
+        }
+      }
     ]
   },
 
@@ -1428,6 +1693,47 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
         ],
         codeSnippet: `.card-grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));\n  gap: 1.5rem;\n}\n\n.card-image-wrap {\n  width: 100%;\n  aspect-ratio: 16 / 10;\n  overflow: hidden;\n  border-radius: 0.75rem;\n}\n\n.card-image-wrap img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n}`
       }
+    ,
+      {
+        "heading": "Matching Card Aspect Ratios to Content Density",
+        "paragraphs": [
+          "In multi-column grids, pairing uniform media ratios with `line-clamp-2` on card titles guarantees aligned bottom borders and CTA buttons across every row. Use `object-cover` with `object-top` for human portraits so heads are never sliced off."
+        ],
+        "table": {
+          "headers": [
+            "UI Card Type",
+            "Best Ratio",
+            "Desktop Columns",
+            "Fallback Alignment"
+          ],
+          "rows": [
+            [
+              "Video / Course Library",
+              "16:9",
+              "3–4 columns",
+              "object-center"
+            ],
+            [
+              "Editorial Blog Feed",
+              "16:9 or 3:2",
+              "2–3 columns",
+              "object-center"
+            ],
+            [
+              "Fashion & Apparel SKU",
+              "3:4 or 4:5",
+              "3–4 columns",
+              "object-top"
+            ],
+            [
+              "General E-Commerce SKU",
+              "1:1 Square",
+              "4–5 columns",
+              "object-contain + white pad"
+            ]
+          ]
+        }
+      }
     ]
   },
 
@@ -1448,6 +1754,27 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           'How to safely handle ultrawide viewports using CSS clamp and max-width containers:'
         ],
         codeSnippet: `/* Fluid responsive container bounded for ultrawide displays */\n.main-layout-container {\n  width: 100%;\n  max-width: 1440px; /* Constrain max width */\n  margin-left: auto;\n  margin-right: auto;\n  padding-left: clamp(1rem, 4vw, 3rem);\n  padding-right: clamp(1rem, 4vw, 3rem);\n}`
+      },
+      {
+        heading: 'Recommended Layout Widths by Content Type',
+        paragraphs: [
+          'Different UI zones scale differently across 1920px, 2560px, 3440px, and 5120px monitors. Keep reading columns tightly bounded while letting media galleries, tables, and analytics dashboards expand progressively.'
+        ],
+        table: {
+          headers: ['Content Type', 'Recommended Max Width', 'Background Behavior', 'UX Rationale'],
+          rows: [
+            ['Long-form prose / articles', '680–760 px (~65 ch)', 'Full-bleed surface', 'Prevents eye-tracking loss on return sweeps'],
+            ['Marketing / calculator hub', '1152–1280 px (max-w-6xl)', 'Full-bleed subtle tint', 'Balances density without excessive empty gutters'],
+            ['Data tables & SaaS dashboards', '1440–1920 px', 'Fluid grid columns', 'Uses extra width for side-by-side panels'],
+            ['Hero banners & photography', '100% viewport width', 'object-cover + max-h cap', 'Prevents giant stretched hero heights (cap at 75vh)']
+          ]
+        }
+      },
+      {
+        heading: 'Avoiding Stretched Hero Media on 21:9 & 32:9',
+        paragraphs: [
+          'A full-width 16:9 hero image placed on a 3440×1440 monitor would expand to 1935 pixels tall—taller than the entire screen height! Combine `aspect-ratio` with `max-height: 75vh` and `object-fit: cover` so hero banners stay framed above the fold across every monitor width.'
+        ]
       }
     ]
   },
@@ -1508,6 +1835,13 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Binding Types & Inner Gutter Allowances",
+        "paragraphs": [
+          "Saddle-stitched booklets lie nearly flat and need only 0.25–0.375\" inner gutter clearance. Perfect-bound magazines (glued square spines) trap 0.125–0.25\" inside the fold, so keep body columns at least 0.5–0.75\" clear of the center gutter."
+        ]
+      }
     ]
   },
 
@@ -1528,6 +1862,52 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           'To calculate your canvas setup dimensions with standard 0.125" bleed, add 0.25 inches (0.125 × 2) to both total width and height:'
         ],
         formula: 'Document Trim Size (Final): 8.5 × 11.0 inches (1:1.294)\nCanvas Width with Bleed = 8.5 + 0.25 = 8.75 inches\nCanvas Height with Bleed = 11.0 + 0.25 = 11.25 inches\nCanvas Pixel Size @ 300 DPI = 2625 × 3375 pixels'
+      }
+    ,
+      {
+        "heading": "Bleed & Trim Reference Chart (300 DPI)",
+        "paragraphs": [
+          "Adding bleed slightly increases total file size without scaling or stretching the interior trim box. Build your document at Trim + 2×Bleed directly inside InDesign, Illustrator, or Canva before exporting print-ready PDFs."
+        ],
+        "table": {
+          "headers": [
+            "Print Product",
+            "Final Trim Size",
+            "Standard Bleed",
+            "File Size With Bleed",
+            "Pixels @ 300 DPI"
+          ],
+          "rows": [
+            [
+              "US Business Card",
+              "3.5\" × 2.0\"",
+              "0.125\" / side",
+              "3.75\" × 2.25\"",
+              "1125 × 675 px"
+            ],
+            [
+              "Postcard / Flyer",
+              "4.0\" × 6.0\"",
+              "0.125\" / side",
+              "4.25\" × 6.25\"",
+              "1275 × 1875 px"
+            ],
+            [
+              "US Letter Sheet",
+              "8.5\" × 11.0\"",
+              "0.125\" / side",
+              "8.75\" × 11.25\"",
+              "2625 × 3375 px"
+            ],
+            [
+              "ISO A4 Sheet",
+              "210 × 297 mm",
+              "3 mm / side",
+              "216 × 303 mm",
+              "2551 × 3579 px"
+            ]
+          ]
+        }
       }
     ]
   },
@@ -1558,6 +1938,13 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Vector vs. Raster Resolution for Highway Viewing",
+        "paragraphs": [
+          "Set logos, headlines, and brand marks as pure vector shapes so print RIP software rasterizes them crisply at any size. Keep photographic background layers at 15–30 effective DPI at final print size (equivalent to 150–300 PPI on a 1:10 scale artboard)."
+        ]
+      }
     ]
   },
 
@@ -1578,6 +1965,47 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           'For a 16×24 inch photo mounted on a 1.5-inch deep gallery stretcher frame:'
         ],
         formula: 'Front View Size: 16 × 24 inches\nSide Frame Depth: 1.5 inches per side (3.0 inches total)\nTurnaround / Staple Allowance: 0.5 inches per side (1.0 inch total)\nTotal Print Width = 16 + 3.0 + 1.0 = 20.0 inches\nTotal Print Height = 24 + 3.0 + 1.0 = 28.0 inches\nDigital Canvas @ 300 DPI = 6000 × 8400 pixels'
+      }
+    ,
+      {
+        "heading": "Common Stretcher Bar Depths & Total Canvas Sizes",
+        "paragraphs": [
+          "Always verify whether your print lab requires image wrap (wrapping outer photo edges onto the frame sides), mirrored wrap (reflecting the outermost 0.75\"–1.5\"), or solid-color border wrap. Use solid or mirrored edges whenever subjects sit close to the front border."
+        ],
+        "table": {
+          "headers": [
+            "Front Face Size",
+            "0.75\" Standard Wrap",
+            "1.5\" Gallery Wrap",
+            "Front Ratio"
+          ],
+          "rows": [
+            [
+              "8\" × 10\"",
+              "9.5\" × 11.5\"",
+              "11\" × 13\"",
+              "4:5"
+            ],
+            [
+              "12\" × 18\"",
+              "13.5\" × 19.5\"",
+              "15\" × 21\"",
+              "2:3"
+            ],
+            [
+              "16\" × 20\"",
+              "17.5\" × 21.5\"",
+              "19\" × 23\"",
+              "4:5"
+            ],
+            [
+              "24\" × 36\"",
+              "25.5\" × 37.5\"",
+              "27\" × 39\"",
+              "2:3"
+            ]
+          ]
+        }
       }
     ]
   },
@@ -1607,6 +2035,14 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
             ['Stretch / Squeeze', 'Distorts width or height independently to force fit.', 'None.', 'Causes severe, amateurish visual distortion.']
           ]
         }
+      }
+    ,
+      {
+        "heading": "Minimum Safe Resolution After Heavy Cropping",
+        "paragraphs": [
+          "Before cropping a wide 16:9 image to 9:16 vertical, verify that the remaining pixel width meets your target platform minimum. Cropping a 1920×1080 frame to 9:16 leaves only 607×1080 pixels—below Instagram and TikTok’s 1080×1920 recommendation."
+        ],
+        "formula": "16:9 4K (3840×2160) → 9:16 Crop = 1215 × 2160 px (Sharp HD Vertical)\n16:9 1080p (1920×1080) → 9:16 Crop = 607 × 1080 px (Soft / Upscaled)"
       }
     ]
   },
@@ -1658,6 +2094,14 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Serving AVIF With WebP & JPEG Fallbacks",
+        "paragraphs": [
+          "Always include explicit `width` and `height` attributes on the inner `<img>` tag inside `<picture>` so the browser preserves exact aspect ratio regardless of which image format downloads first."
+        ],
+        "codeSnippet": "<picture>\n  <source srcset=\"/hero.avif\" type=\"image/avif\" />\n  <source srcset=\"/hero.webp\" type=\"image/webp\" />\n  <img src=\"/hero.jpg\" alt=\"Hero preview\" width=\"1200\" height=\"675\" loading=\"eager\" />\n</picture>"
+      }
     ]
   },
 
@@ -1678,6 +2122,27 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           'This Node.js script standardizes any arbitrary incoming image into an exact 1080×1080 1:1 square canvas with white padding:'
         ],
         codeSnippet: `const sharp = require('sharp');\n\nasync function standardizeProductImage(inputBuffer) {\n  return await sharp(inputBuffer)\n    .resize({\n      width: 1080,\n      height: 1080,\n      fit: 'contain',\n      background: { r: 255, g: 255, b: 255, alpha: 1 }\n    })\n    .webp({ quality: 85 })\n    .toBuffer();\n}`
+      },
+      {
+        heading: 'Marketplace Aspect Ratio Standards (2026)',
+        paragraphs: [
+          'Most major e-commerce platforms recommend square (1:1) or vertical (4:5) canvases with high minimum resolution so hover-to-zoom remains sharp without exceeding page weight budgets.'
+        ],
+        table: {
+          headers: ['Platform', 'Preferred Ratio', 'Recommended Size', 'Fit Strategy'],
+          rows: [
+            ['Shopify Collection Grid', '1:1 or 4:5', '2048 × 2048 or 1600 × 2000', 'Pad (contain) on uniform neutral background'],
+            ['Amazon Main Listing', '1:1 Square', '2000 × 2000 px', 'Pure white (#FFFFFF), 85% product fill'],
+            ['Instagram / Meta Shop', '1:1 or 4:5', '1080 × 1080 or 1080 × 1350', 'Contain or smart focal-point crop'],
+            ['Google Merchant Center', '1:1 (max 2:1)', '1200 × 1200 px min', 'No overlays, no stretched resizing']
+          ]
+        }
+      },
+      {
+        heading: 'When to Use Pad (Contain) vs. Smart Crop (Cover)',
+        paragraphs: [
+          'Use `contain` padding for hard product silhouettes (shoes, bottles, electronics, furniture) so edges and accessories are never chopped off. Reserve `cover` focal-point cropping for lifestyle photography where background edges can be trimmed safely.'
+        ]
       }
     ]
   },
@@ -1698,6 +2163,47 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
         paragraphs: [
           'Because ultrawide monitors extend far into a user\'s horizontal peripheral field, flat ultrawide screens cause optical distortion at the outer corners. Curved displays (such as 1000R or 1500R) keep the entire display surface at an equal focal distance from your eyes.'
         ]
+      }
+    ,
+      {
+        "heading": "Side-by-Side Workspace Comparison",
+        "paragraphs": [
+          "Ultrawide monitors eliminate the thick center bezel gap of dual-monitor setups, letting video editors view wider timelines, coders place editor + browser + terminal side by side, and gamers experience fuller peripheral immersion."
+        ],
+        "table": {
+          "headers": [
+            "Monitor Class",
+            "Aspect Ratio",
+            "Typical Resolution",
+            "Equivalent 16:9 Panels"
+          ],
+          "rows": [
+            [
+              "27\" QHD Standard",
+              "16:9",
+              "2560 × 1440 px",
+              "1.0× baseline"
+            ],
+            [
+              "34\" Curved Ultrawide",
+              "21:9 (~2.39:1)",
+              "3440 × 1440 px",
+              "1.34× width"
+            ],
+            [
+              "38\" Productivity UW",
+              "24:10 (2.40:1)",
+              "3840 × 1600 px",
+              "1.50× width + 11% height"
+            ],
+            [
+              "49\" Super Ultrawide",
+              "32:9",
+              "5120 × 1440 px",
+              "2.0× 27\" QHD side by side"
+            ]
+          ]
+        }
       }
     ]
   },
@@ -1727,6 +2233,13 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
           ]
         }
       }
+    ,
+      {
+        "heading": "Why OLED TVs Handle Letterboxing Better Than LCD",
+        "paragraphs": [
+          "On traditional backlit LCD TVs, black letterbox bars above and below 2.39:1 movies can glow dark gray in dim rooms. Because OLED and QD-OLED pixels emit zero light when black, letterbox bars blend invisibly into dark room walls—making the TV effectively act like a cinema-scope screen."
+        ]
+      }
     ]
   },
 
@@ -1745,6 +2258,21 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
         heading: 'Integer vs Bilinear Scaling Mechanics',
         paragraphs: [
           'When scaling 1080p (1920×1080) to 4K (3840×2160), exactly 4 physical pixels (2×2 block) represent one source pixel. Integer scaling duplicates the pixels cleanly, preserving razor-sharp edges. When scaling arbitrary resolutions like 1080p to 1440p (1.33x multiplier), bilinear filtering blends neighboring subpixels, creating fuzzy text.'
+        ],
+        table: {
+          headers: ['Input → Output Resolution', 'Scale Factor', 'Integer Exact?', 'Visual Result'],
+          rows: [
+            ['1280×720 → 2560×1440', '2.0× × 2.0×', 'Yes (4 px block)', 'Razor sharp, ideal for retro/pixel art'],
+            ['1920×1080 → 3840×2160', '2.0× × 2.0×', 'Yes (4 px block)', 'Clean crisp edges with GPU integer scaling'],
+            ['1920×1080 → 2560×1440', '1.33× × 1.33×', 'No (fractional)', 'Slight softening from bilinear interpolation'],
+            ['1024×768 (4:3) → 1920×1080 (16:9)', '1.88× × 1.41×', 'No (mismatched)', '33% horizontal stretching if aspect lock is off']
+          ]
+        }
+      },
+      {
+        heading: 'How to Fix Stretched or Blurry Output in GPU Settings',
+        paragraphs: [
+          'Open NVIDIA Control Panel, AMD Adrenalin, or Intel Graphics Command Center and change Display Scaling Mode from "Full Panel" (which stretches non-native signals) to "Aspect Ratio" or "Integer Scaling". This locks the source shape and adds clean pillarbox/letterbox borders whenever the signal ratio differs from your monitor.'
         ]
       }
     ]
@@ -1774,6 +2302,18 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
             ['OnePlus Open', '20:9 (Natural Smartphone)', '~1.07:1 (Near-Square)', '2440 × 2268 px']
           ]
         }
+      },
+      {
+        heading: 'Video & Media Behavior on Near-Square Inner Screens',
+        paragraphs: [
+          'Because unfolded foldable canvases sit close to a 1:1 square (~1.07:1 to 1.20:1), standard 16:9 widescreen videos leave noticeable top and bottom letterbox bars, occupying roughly 60–67% of the screen area. Conversely, 4:3 classic media, PDF documents, and split-screen multitasking panes utilize nearly 100% of the inner display cleanly.'
+        ]
+      },
+      {
+        heading: 'CSS & Responsive Media Tips for Foldables',
+        paragraphs: [
+          'Avoid hardcoding `aspect-[16/9]` cards at full width on foldable inner screens—a 750px-wide 16:9 card stays balanced, whereas stretching tall `aspect-[4/5]` images full width can push all text below the fold. Use CSS Grid `auto-fit` with `minmax(280px, 1fr)` so single-column outer screens naturally expand into clean two-column inner layouts when unfolded.'
+        ]
       }
     ]
   },
@@ -1803,6 +2343,13 @@ export const DETAILED_GUIDES: Record<string, DetailedGuideContent> = {
             ['24" Monitor (16:9)', '~11.8 inches', '24" Monitor in Portrait (9:16)', '~20.9 inches tall', 'Ideal code/chat sidecar']
           ]
         }
+      }
+    ,
+      {
+        "heading": "Matching OS Display Scaling Across Mixed PPI Screens",
+        "paragraphs": [
+          "When pairing a high-PPI laptop screen (e.g., 220+ PPI at 150–200% scaling) with an external 27-inch 1440p monitor (109 PPI at 100% scaling), configure per-display scaling in Windows Display Settings or macOS Displays so fonts appear physically consistent when dragging windows across screens."
+        ]
       }
     ]
   }

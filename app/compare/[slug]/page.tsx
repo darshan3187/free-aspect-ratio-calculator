@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import { COMPARISONS_DATA } from '@/data/comparisons';
+import { COMPARE_IMAGES } from '@/data/compareImages';
 import { ComparisonTemplate } from '@/components/templates/ComparisonTemplate';
 import { SITE_URL } from '@/utils/constants';
 
@@ -36,6 +37,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: data.meta.description,
       type: 'article',
       url: `${SITE_URL}/compare/${slug}`,
+      images: COMPARE_IMAGES[slug]
+        ? [{ url: `${SITE_URL}${COMPARE_IMAGES[slug].og}`, width: 1200, height: 630, alt: COMPARE_IMAGES[slug].alt }]
+        : undefined,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: data.meta.title,
+      description: data.meta.description,
+      images: COMPARE_IMAGES[slug] ? [`${SITE_URL}${COMPARE_IMAGES[slug].og}`] : undefined,
     },
   };
 }

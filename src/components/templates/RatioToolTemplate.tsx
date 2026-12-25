@@ -191,7 +191,7 @@ export function RatioToolTemplate({ data }: RatioToolTemplateProps) {
               <span className="text-slate-800">{data.name}</span>
             </nav>
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-white via-neutral-200 to-neutral-400 bg-clip-text text-transparent mb-3 font-sans">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 mb-3 font-sans">
               {data.name} Calculator
             </h1>
             <p className="text-base sm:text-lg text-slate-500 max-w-3xl mx-auto leading-relaxed">

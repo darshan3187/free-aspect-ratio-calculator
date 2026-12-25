@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { Metadata } from 'next';
 import { COMPARISONS_DATA } from '@/data/comparisons';
+import { COMPARE_IMAGES } from '@/data/compareImages';
 import { RATIOS_DATA } from '@/data/ratios';
 import CalculatorHeader from '@/components/CalculatorHeader';
 import FooterSection from '@/components/FooterSection';
@@ -59,8 +60,8 @@ export default function CompareHubPage() {
               <span className="text-slate-800">Comparisons Hub</span>
             </nav>
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-white via-neutral-200 to-neutral-400 bg-clip-text text-transparent font-sans">
-              Aspect Ratio & Resolution Comparisons
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 font-sans">
+              Aspect Ratio &amp; Resolution Comparisons
             </h1>
             <p className="text-base sm:text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
               Detailed side-by-side visual breakdowns, specification matrices, pros/cons, and industry recommendations to help you select the ideal aspect ratio or screen resolution.
@@ -85,41 +86,57 @@ export default function CompareHubPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {comparisonsList.map((comp) => (
-              <article
-                key={comp.slug}
-                className="bg-white border border-slate-200 rounded-xl p-6 hover:border-blue-500 transition-all flex flex-col justify-between group"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[10px] font-mono px-2.5 py-1 rounded bg-blue-50 text-blue-600 border border-blue-200">
-                      {comp.itemAName} vs {comp.itemBName}
-                    </span>
+            {comparisonsList.map((comp) => {
+              const img = COMPARE_IMAGES[comp.slug];
+              return (
+                <article
+                  key={comp.slug}
+                  className="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:border-blue-500 hover:shadow-md transition-all flex flex-col justify-between group"
+                >
+                  {img && (
+                    <Link href={`/compare/${comp.slug}`} prefetch={false} className="block aspect-[1200/630] bg-slate-950 overflow-hidden border-b border-slate-200">
+                      <img
+                        src={img.src}
+                        alt={img.alt}
+                        width={1200}
+                        height={630}
+                        loading="lazy"
+                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                      />
+                    </Link>
+                  )}
+
+                  <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                    <div className="space-y-2.5">
+                      <span className="inline-block text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 font-semibold">
+                        {comp.itemAName} vs {comp.itemBName}
+                      </span>
+
+                      <h3 className="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors leading-snug">
+                        {comp.title}
+                      </h3>
+
+                      <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
+                        {comp.overview}
+                      </p>
+                    </div>
+
+                    <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
+                      <span className="text-[11px] font-mono text-slate-500">
+                        Specs Matrix
+                      </span>
+                      <Link
+                        href={`/compare/${comp.slug}`}
+                        prefetch={false}
+                        className="text-xs font-semibold text-blue-600 group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-1 whitespace-nowrap"
+                      >
+                        View Comparison →
+                      </Link>
+                    </div>
                   </div>
-
-                  <h3 className="font-bold text-slate-900 text-lg group-hover:text-blue-600 transition-colors">
-                    {comp.title}
-                  </h3>
-
-                  <p className="text-xs text-slate-500 line-clamp-3 leading-relaxed">
-                    {comp.overview}
-                  </p>
-                </div>
-
-                <div className="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between">
-                  <span className="text-xs font-mono text-slate-500">
-                    Detailed Specs Matrix
-                  </span>
-                  <Link
-                    href={`/compare/${comp.slug}`}
-                    prefetch={false}
-                    className="text-xs font-mono font-semibold text-blue-600 group-hover:translate-x-1 transition-transform flex items-center gap-1"
-                  >
-                    View Comparison →
-                  </Link>
-                </div>
-              </article>
-            ))}
+                </article>
+              );
+            })}
           </div>
         </section>
 
@@ -146,7 +163,7 @@ export default function CompareHubPage() {
                   <th className="py-3 px-4 text-right">Calculator</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-neutral-800/60 font-sans text-slate-600">
+              <tbody className="divide-y divide-slate-200 font-sans text-slate-600">
                 {ratiosList.map((r) => (
                   <tr key={r.slug} className="hover:bg-slate-200/30 transition-colors">
                     <td className="py-3 px-4 font-bold text-slate-900 font-mono">{r.name}</td>
@@ -198,6 +215,44 @@ export default function CompareHubPage() {
                 Displaying non-native aspect ratios forces either black pillarbox/letterbox padding or destructive cropping. Always match your export container proportion to the destination screen standard whenever possible.
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* Contextual Links to Technical Guides */}
+        <section aria-labelledby="compare-guides-heading" className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 mb-12 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <h2 id="compare-guides-heading" className="text-xl sm:text-2xl font-bold text-slate-900 font-sans">
+              Deep-Dive Resolution &amp; Format Guides
+            </h2>
+            <Link href="/guides" className="text-xs font-mono font-semibold text-blue-600 hover:underline">
+              Browse All 58 Guides →
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+            <Link href="/guides/1080p-vs-1440p-vs-4k" className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-500 text-slate-700 hover:text-slate-900 font-medium transition-colors">
+              1080p vs 1440p vs 4K →
+            </Link>
+            <Link href="/guides/4k-vs-uhd-difference" className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-500 text-slate-700 hover:text-slate-900 font-medium transition-colors">
+              4K vs UHD Explained →
+            </Link>
+            <Link href="/guides/what-is-2k-resolution" className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-500 text-slate-700 hover:text-slate-900 font-medium transition-colors">
+              What Is 2K Resolution? →
+            </Link>
+            <Link href="/guides/common-screen-resolutions" className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-500 text-slate-700 hover:text-slate-900 font-medium transition-colors">
+              Screen Resolutions Chart →
+            </Link>
+            <Link href="/guides/ultrawide-monitor-resolutions" className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-500 text-slate-700 hover:text-slate-900 font-medium transition-colors">
+              Ultrawide 21:9 &amp; 32:9 →
+            </Link>
+            <Link href="/guides/cinematic-aspect-ratios" className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-500 text-slate-700 hover:text-slate-900 font-medium transition-colors">
+              Cinematic Aspect Ratios →
+            </Link>
+            <Link href="/guides/social-media-image-dimensions-cheat-sheet" className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-500 text-slate-700 hover:text-slate-900 font-medium transition-colors">
+              Social Media Cheat Sheet →
+            </Link>
+            <Link href="/guides/viewing-distance-print-resolution" className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-500 text-slate-700 hover:text-slate-900 font-medium transition-colors">
+              Viewing Distance vs DPI →
+            </Link>
           </div>
         </section>
 

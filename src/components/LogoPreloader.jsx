@@ -3,32 +3,39 @@
 import React, { useEffect, useState } from 'react';
 
 const RATIOS = ['1:1', '4:3', '16:9'];
+const BOT_UA_RE = /bot|crawl|spider|slurp|googlebot|bingbot|yandex|baiduspider|duckduckbot|lighthouse|headless|prerender|pagespeed/i;
 
 export default function LogoPreloader() {
-  const [visible, setVisible] = useState(true);
+  const [visible, setVisible] = useState(false);
   const [exiting, setExiting] = useState(false);
   const [ratioIndex, setRatioIndex] = useState(0);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
+    // Never block search crawlers, automated audits, or reduced-motion users
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReduced) {
-      setVisible(false);
+    const isBot = BOT_UA_RE.test(navigator.userAgent || '');
+    // Show studio preloader only on the main dashboard (/), keeping inner SEO landing pages instant (0ms LCP)
+    const isDashboard = window.location.pathname === '/';
+
+    if (prefersReduced || isBot || !isDashboard) {
       return;
     }
+
+    setVisible(true);
 
     // Lock body scroll while preloader is active, then unlock to reveal dashboard
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
 
-    const t1 = setTimeout(() => setRatioIndex(1), 750);
-    const t2 = setTimeout(() => setRatioIndex(2), 1450);
+    const t1 = setTimeout(() => setRatioIndex(1), 650);
+    const t2 = setTimeout(() => setRatioIndex(2), 1300);
     const tExit = setTimeout(() => {
       setExiting(true);
       document.body.style.overflow = prevOverflow;
-    }, 2450);
-    const tDone = setTimeout(() => setVisible(false), 3050);
+    }, 2200);
+    const tDone = setTimeout(() => setVisible(false), 2900);
 
     return () => {
       document.body.style.overflow = prevOverflow;
@@ -105,7 +112,7 @@ export default function LogoPreloader() {
 
         {/* Masked Kinetic Brand Lockup */}
         <div className="overflow-hidden mt-3">
-          <div className="animate-[maskSlideUp_0.7s_cubic-bezier(0.16,1,0.3,1)_0.35s_both] text-center">
+          <div className="animate-[maskSlideUp_0.7s_cubic-bezier(0.16,1,0.3,1)_0.3s_both] text-center">
             <span className="block text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 font-sans">
               Aspect Ratio Calculator
             </span>
@@ -113,7 +120,7 @@ export default function LogoPreloader() {
         </div>
 
         <div className="overflow-hidden mt-2">
-          <div className="animate-[maskSlideUp_0.7s_cubic-bezier(0.16,1,0.3,1)_0.55s_both] text-center">
+          <div className="animate-[maskSlideUp_0.7s_cubic-bezier(0.16,1,0.3,1)_0.5s_both] text-center">
             <span className="block text-[11px] font-mono uppercase tracking-[0.22em] text-slate-500">
               A Digital Experience by ZWP
             </span>
@@ -122,7 +129,7 @@ export default function LogoPreloader() {
 
         {/* Smooth Progress Line */}
         <div className="mt-7 w-40 h-[2.5px] bg-slate-200 rounded-full overflow-hidden">
-          <div className="h-full bg-slate-900 rounded-full animate-[preloaderBar_2.35s_cubic-bezier(0.16,1,0.3,1)_forwards]" />
+          <div className="h-full bg-slate-900 rounded-full animate-[preloaderBar_2.1s_cubic-bezier(0.16,1,0.3,1)_forwards]" />
         </div>
       </div>
     </div>

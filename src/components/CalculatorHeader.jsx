@@ -24,6 +24,9 @@ const QUICK_TOOLS = [
   { href: '/5-4-aspect-ratio-calculator', label: '5:4' },
   { href: '/4-5-aspect-ratio-calculator', label: '4:5' },
   { href: '/16-10-aspect-ratio-calculator', label: '16:10' },
+  { href: '/2-39-1-aspect-ratio-calculator', label: '2.39:1' },
+  { href: '/32-9-aspect-ratio-calculator', label: '32:9' },
+  { href: '/golden-ratio-aspect-ratio-calculator', label: 'Golden' },
 ];
 
 export default function CalculatorHeader({ showGuide = false, onToggleGuide = null }) {
