@@ -195,10 +195,21 @@ export default function FooterSection({ onSelectPreset = null }) {
         </div>
       </div>
 
-      {/* Copyright Line */}
-      <div className="pt-4 sm:pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-[10px] sm:text-[11px] text-[#888888] text-center sm:text-left font-sans">
+      {/* Copyright & Studio Attribution */}
+      <div className="max-w-6xl mx-auto pt-4 sm:pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-2.5 text-[11px] text-slate-500 text-center sm:text-left font-sans">
         <p>© {new Date().getFullYear()} Aspect Ratio Calculator. All rights reserved.</p>
-        <p className="font-mono">Built with Next.js 15 & React • Multi-Page Web App (MPA)</p>
+        <p className="tracking-wide">
+          A Digital Experience by{' '}
+          <a
+            href="https://www.zwpstudios.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="ZWP Studios (opens in a new tab)"
+            className="font-semibold text-slate-700 hover:text-blue-600 underline-offset-4 hover:underline transition-colors"
+          >
+            ZWP
+          </a>
+        </p>
       </div>
     </footer>
   );
