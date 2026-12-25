@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import Script from "next/script";
 import { SITE_URL } from "@/utils/constants";
+import SmoothScrollProvider from "@/components/SmoothScrollProvider";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -134,6 +135,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} bg-slate-50 text-slate-600 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col justify-between`}
       >
+        <SmoothScrollProvider />
         <div className="relative min-h-screen flex flex-col justify-between">
           <div className="hero-mesh-bg" />
           <div className="relative z-10">{children}</div>

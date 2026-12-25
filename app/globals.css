@@ -138,7 +138,23 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 
 html {
   -webkit-overflow-scrolling: touch;
-  scroll-behavior: smooth;
+}
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+@keyframes navProgress {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
 }
 
 @media screen and (max-width: 640px) {

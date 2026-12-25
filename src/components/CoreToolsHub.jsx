@@ -92,7 +92,6 @@ export default function CoreToolsHub() {
                 </span>
                 <Link
                   href={`/${tool.slug}`}
-                  prefetch={false}
                   className="text-xs font-semibold text-blue-600 group-hover:translate-x-1 transition-transform flex items-center gap-1 font-sans"
                 >
                   Open Tool
@@ -118,7 +117,6 @@ export default function CoreToolsHub() {
           </div>
           <Link
             href="/compare"
-            prefetch={false}
             className="text-xs font-mono text-blue-600 hover:underline flex items-center gap-1 shrink-0"
           >
             View All Comparisons Hub
@@ -154,7 +152,6 @@ export default function CoreToolsHub() {
                 </span>
                 <Link
                   href={`/compare/${comp.slug}`}
-                  prefetch={false}
                   className="text-xs font-semibold text-purple-400 group-hover:translate-x-1 transition-transform flex items-center gap-1 font-sans"
                 >
                   Compare
@@ -180,7 +177,6 @@ export default function CoreToolsHub() {
           </div>
           <Link
             href="/guides"
-            prefetch={false}
             className="text-xs font-mono text-blue-600 hover:underline flex items-center gap-1 shrink-0"
           >
             Explore All Guides Hub
@@ -206,7 +202,6 @@ export default function CoreToolsHub() {
               <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-end">
                 <Link
                   href={`/guides/${guide.slug}`}
-                  prefetch={false}
                   className="text-xs font-semibold text-emerald-600 group-hover:translate-x-1 transition-transform flex items-center gap-1 font-sans"
                 >
                   Read Guide

@@ -57,7 +57,6 @@ export default function CalculatorHeader({ showGuide = false, onToggleGuide = nu
                 <Link
                   key={item.href}
                   href={item.href}
-                  prefetch={false}
                   className={`px-3 py-1.5 rounded-full text-xs font-medium transition-all ${
                     active
                       ? 'bg-slate-900 text-white font-semibold shadow-sm'
@@ -107,7 +106,6 @@ export default function CalculatorHeader({ showGuide = false, onToggleGuide = nu
             <Link
               key={tool.href}
               href={tool.href}
-              prefetch={false}
               className={`px-2.5 py-1 rounded-lg border transition-colors whitespace-nowrap font-mono ${
                 isToolActive
                   ? 'bg-blue-600/20 text-blue-700 border-blue-500/50 font-semibold'
